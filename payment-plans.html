@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خطط الدفع · MADAR</title>
+<meta name="description" content="ثلاث خطط دفع وحاسبة أقساط لمدار النرجس.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B3A32'/%3E%3Cpath d='M7 24V8l9 9 9-9v16' fill='none' stroke='%23EDE8DF' stroke-width='2.2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="خطط الدفع · MADAR">
+<meta property="og:description" content="ثلاث خطط دفع وحاسبة أقساط لمدار النرجس.">
+<meta property="og:type" content="website">
+</head>
+<body>
+<div class="scrollprog" aria-hidden="true"><i></i></div>
+<header class="site-head">
+  <div class="site-head__in">
+    <a class="brand" href="index.html" aria-label="MADAR — مدار">
+      <span class="brand__mark">MADAR</span><span class="brand__ar">مدار</span><span class="brand__dot"></span>
+    </a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="community.html"><span class="ar">الحي</span><span class="en">Community</span></a>
+      <a href="residences.html"><span class="ar">الوحدات</span><span class="en">Residences</span></a>
+      <a href="amenities.html"><span class="ar">المرافق</span><span class="en">Amenities</span></a>
+      <a href="location.html"><span class="ar">الموقع</span><span class="en">Location</span></a>
+      <a href="payment-plans.html" aria-current="page"><span class="ar">الدفع</span><span class="en">Payment plans</span></a>
+      <a href="journal.html"><span class="ar">المجلة</span><span class="en">Journal</span></a>
+      <a href="about.html"><span class="ar">عن مدار</span><span class="en">About</span></a>
+      <a href="contact.html"><span class="ar">تواصل</span><span class="en">Contact</span></a>
+    </nav>
+    <div class="head-actions">
+      <button class="langbtn" type="button" aria-label="Switch to English"><span class="langbtn__label">EN</span></button>
+      <a class="btn btn--sm" href="register.html"><span class="ar">سجّل اهتمامك</span><span class="en">Register</span></a>
+      <button class="menubtn" type="button" aria-expanded="false" aria-label="القائمة"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mnav" role="dialog" aria-modal="true" aria-label="القائمة">
+  <div class="mnav__top">
+    <a class="brand" href="index.html"><span class="brand__mark">MADAR</span><span class="brand__ar">مدار</span></a>
+    <button class="btn btn--ghost btn--sm mnav__close" type="button"><span class="ar">إغلاق</span><span class="en">Close</span></button>
+  </div>
+  <a href="community.html"><span class="ar">الحي</span><span class="en">Community</span><small>01</small></a>
+  <a href="residences.html"><span class="ar">الوحدات</span><span class="en">Residences</span><small>02</small></a>
+  <a href="amenities.html"><span class="ar">المرافق</span><span class="en">Amenities</span><small>03</small></a>
+  <a href="location.html"><span class="ar">الموقع</span><span class="en">Location</span><small>04</small></a>
+  <a href="payment-plans.html"><span class="ar">الدفع</span><span class="en">Payment plans</span><small>05</small></a>
+  <a href="journal.html"><span class="ar">المجلة</span><span class="en">Journal</span><small>06</small></a>
+  <a href="about.html"><span class="ar">عن مدار</span><span class="en">About</span><small>07</small></a>
+  <a href="contact.html"><span class="ar">تواصل</span><span class="en">Contact</span><small>08</small></a>
+  <div class="mnav__foot">
+    <a class="btn btn--block" href="register.html"><span class="ar">سجّل اهتمامك</span><span class="en">Register interest</span></a>
+    <button class="langbtn" type="button"><span class="langbtn__label">EN</span></button>
+  </div>
+</div>
+<main id="main">
+
+<section class="section section--tight">
+  <div class="wrap stack">
+    <div class="eyebrow"><span class="ar">الدفع</span><span class="en">Payment</span></div>
+    <h1><span class="ar">الحساب كاملاً، أمامك.</span><span class="en">The whole sum, in front of you.</span></h1>
+    <p class="lede"><span class="ar">ثلاث خطط، وحاسبة تعرض كل خطوة: السعر، الدفعة الأولى، المتبقي، عدد الأشهر، والقسط. الأرقام توضيحية وليست عرضاً ملزماً.</span><span class="en">Three plans and a calculator that shows every step: price, down payment, balance, months, instalment. The numbers are illustrative, not an offer.</span></p>
+  </div>
+</section>
+
+<section class="section section--flush" style="padding-top:0">
+  <div class="wrap grid g3">
+    <div class="card reveal d1"><div class="card__body">
+      <div class="row" style="justify-content:space-between"><span class="eyebrow" style="margin:0"><span class="ar">خطة</span><span class="en">Plan</span> 1</span><span class="mono">10/50/40</span></div>
+      <h3><span class="ar">خطة البناء</span><span class="en">The build plan</span></h3>
+      <p class="small" style="margin:0"><span class="ar">10٪ عند الحجز، 50٪ على 30 شهراً أثناء البناء، 40٪ عند التسليم.</span><span class="en">10% on booking, 50% across 30 months of construction, 40% at handover.</span></p>
+      <div class="badge-line" style="margin-top:auto;padding-top:10px"><span>30 <span class="ar">شهراً</span><span class="en">months</span></span><span>10% <span class="ar">أول</span><span class="en">down</span></span></div>
+    </div></div><div class="card reveal d2"><div class="card__body">
+      <div class="row" style="justify-content:space-between"><span class="eyebrow" style="margin:0"><span class="ar">خطة</span><span class="en">Plan</span> 2</span><span class="mono">15/65/20</span></div>
+      <h3><span class="ar">خطة التسليم</span><span class="en">The handover plan</span></h3>
+      <p class="small" style="margin:0"><span class="ar">15٪ عند الحجز، 65٪ على 30 شهراً، 20٪ عند التسليم.</span><span class="en">15% on booking, 65% over 30 months, 20% at handover.</span></p>
+      <div class="badge-line" style="margin-top:auto;padding-top:10px"><span>30 <span class="ar">شهراً</span><span class="en">months</span></span><span>15% <span class="ar">أول</span><span class="en">down</span></span></div>
+    </div></div><div class="card reveal d3"><div class="card__body">
+      <div class="row" style="justify-content:space-between"><span class="eyebrow" style="margin:0"><span class="ar">خطة</span><span class="en">Plan</span> 3</span><span class="mono">20/30/50</span></div>
+      <h3><span class="ar">خطة التمويل</span><span class="en">The finance plan</span></h3>
+      <p class="small" style="margin:0"><span class="ar">20٪ عند الحجز، 30٪ على 24 شهراً، 50٪ عند التسليم بتمويل بنكي.</span><span class="en">20% on booking, 30% over 24 months, 50% at handover through bank finance.</span></p>
+      <div class="badge-line" style="margin-top:auto;padding-top:10px"><span>24 <span class="ar">شهراً</span><span class="en">months</span></span><span>20% <span class="ar">أول</span><span class="en">down</span></span></div>
+    </div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="calc" id="calc">
+      <div class="calc__form">
+        <div class="stack-sm"><div class="eyebrow"><span class="ar">الحاسبة</span><span class="en">Calculator</span></div><h2 style="font-size:clamp(1.4rem,2.4vw,1.9rem)"><span class="ar">احسب قسطك</span><span class="en">Work out the instalment</span></h2></div>
+        <div class="field">
+          <label for="c-price"><span class="ar">سعر الوحدة (ر.س)</span><span class="en">Unit price (SAR)</span></label>
+          <input id="c-price" type="number" min="500000" max="12000000" step="10000" value="3350000" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label for="c-down"><span><span class="ar">الدفعة الأولى</span><span class="en">Down payment</span></span><b id="c-down-out">10%</b></label>
+          <input id="c-down" type="range" min="5" max="40" step="1" value="10">
+        </div>
+        <div class="field">
+          <label for="c-term"><span><span class="ar">مدة السداد</span><span class="en">Term</span></span><b id="c-term-out">3 <span class="ar">سنوات</span><span class="en">years</span></b></label>
+          <input id="c-term" type="range" min="1" max="8" step="1" value="3">
+        </div>
+        <div class="field">
+          <label for="c-plan"><span class="ar">خطة الدفع</span><span class="en">Payment plan</span></label>
+          <select id="c-plan">
+            <option value="plan-a"><span class="ar">خطة البناء</span><span class="en">The build plan</span></option><option value="plan-b"><span class="ar">خطة التسليم</span><span class="en">The handover plan</span></option><option value="plan-c"><span class="ar">خطة التمويل</span><span class="en">The finance plan</span></option>
+          </select>
+        </div>
+        <p class="small" id="o-plan-note" style="margin:0"></p>
+      </div>
+      <div class="calc__out">
+        <div class="big-out" id="o-monthly">—</div>
+        <dl class="kv">
+          <dt><span class="ar">عند التسليم</span><span class="en">At handover</span></dt><dd id="o-balloon">—</dd>
+          <dt><span class="ar">الدفعة الأولى</span><span class="en">Down payment</span></dt><dd id="o-down">—</dd>
+          <dt><span class="ar">المتبقي</span><span class="en">Balance</span></dt><dd id="o-financed">—</dd>
+          <dt><span class="ar">عدد الأشهر</span><span class="en">Months</span></dt><dd id="o-months">—</dd>
+        </dl>
+        <div class="arith" id="o-arith"></div>
+        <div class="sched" id="o-sched"></div>
+        <p class="small" style="margin:0"><span class="ar">الحساب توضيحي ولا يشكّل عرضاً أو التزاماً. لا تُحتسب فوائد أو رسوم تمويل. تخضع الأسعار والخطط لموافقة البائع ولتغيرها.</span><span class="en">This calculation is illustrative and is not an offer or a commitment. No interest or finance charges are modelled. Prices and plans are subject to seller approval and change.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper2">
+  <div class="wrap split">
+    <div class="stack-sm reveal"><div class="eyebrow"><span class="ar">التمويل</span><span class="en">Finance</span></div><h2><span class="ar">البنك شريك، لا بديل.</span><span class="en">The bank is a partner, not a substitute.</span></h2></div>
+    <div class="stack-sm"><p class="lede"><span class="ar">خطة التمويل تفترض موافقة بنكية على 50٪ من قيمة الوحدة عند التسليم. نعمل مع ثلاثة بنوك، ونرسل الملف بعد التوقيع لا قبله.</span><span class="en">The finance plan assumes a bank approval for 50% of the unit value at handover. We work with three banks and send the file after signature, not before.</span></p><a class="linkarrow" href="register.html"><span class="ar">تحدث مع فريق البيع</span><span class="en">Talk to the sales team</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand__mark">MADAR</span><span class="brand__ar">مدار</span><span class="brand__dot"></span></a>
+        <p class="small" style="margin-top:14px;max-width:34ch"><span class="ar">مطوّر سكني في الرياض. نخطط ونبني مجتمعات مسوّرة صغيرة، بمواد محلية وحدائق حقيقية.</span><span class="en">A residential developer in Riyadh. We plan and build small gated communities with local materials and real gardens.</span></p>
+      </div>
+      <div>
+        <div class="foot-h"><span class="ar">الموقع</span><span class="en">Explore</span></div>
+        <ul class="foot-list">
+          <li><a href="community.html"><span class="ar">الحي والمخطط</span><span class="en">The community</span></a></li>
+          <li><a href="residences.html"><span class="ar">الوحدات</span><span class="en">Residences</span></a></li>
+          <li><a href="amenities.html"><span class="ar">المرافق</span><span class="en">Amenities</span></a></li>
+          <li><a href="location.html"><span class="ar">الموقع</span><span class="en">Location</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="foot-h"><span class="ar">البيع</span><span class="en">Sales</span></div>
+        <ul class="foot-list">
+          <li><a href="payment-plans.html"><span class="ar">خطط الدفع</span><span class="en">Payment plans</span></a></li>
+          <li><a href="register.html"><span class="ar">سجّل اهتمامك</span><span class="en">Register interest</span></a></li>
+          <li><a href="journal.html"><span class="ar">المجلة</span><span class="en">Journal</span></a></li>
+          <li><a href="contact.html"><span class="ar">تواصل</span><span class="en">Contact</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="foot-h"><span class="ar">مركز البيع</span><span class="en">Sales centre</span></div>
+        <p class="small" style="margin:0 0 8px"><span class="ar">مركز البيع، طريق أنس بن مالك، حي النرجس، الرياض 13327</span><span class="en">Sales centre, Anas Bin Malik Road, Al Narjis, Riyadh 13327</span></p>
+        <p class="small mono" style="margin:0 0 4px" dir="ltr">+966 11 488 3020</p>
+        <p class="small" style="margin:0"><a href="mailto:sales@madar.sa">sales@madar.sa</a></p>
+        <p class="small" style="margin:6px 0 0"><span class="ar">الأحد – الخميس 9ص – 6م · السبت 10ص – 4م</span><span class="en">Sun–Thu 9am–6pm · Sat 10am–4pm</span></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 <span class="ar">مدار للتطوير العقاري</span><span class="en">MADAR Real Estate Development</span></span>
+      <span><span class="ar">الأسعار والمواصفات توضيحية وقابلة للتغيير. هذا موقع تجريبي لأغراض العرض.</span><span class="en">Prices and specifications are indicative and subject to change. This is a demonstration site.</span></span>
+    </div>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
