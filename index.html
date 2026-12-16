@@ -1,1 +1,832 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>MADAR</title><link rel="stylesheet" href="style.css"></head><body><h1>MADAR</h1></body></html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MADAR — مدار</title>
+<meta name="description" content="مدار النرجس: مجتمع سكني مسوّر في شمال الرياض. 46 وحدة بين فيلات وتاون هاوس على 11٫4 هكتار.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B3A32'/%3E%3Cpath d='M7 24V8l9 9 9-9v16' fill='none' stroke='%23EDE8DF' stroke-width='2.2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="MADAR — مدار">
+<meta property="og:description" content="مدار النرجس: مجتمع سكني مسوّر في شمال الرياض. 46 وحدة بين فيلات وتاون هاوس على 11٫4 هكتار.">
+<meta property="og:type" content="website">
+</head>
+<body>
+<div class="scrollprog" aria-hidden="true"><i></i></div>
+<header class="site-head">
+  <div class="site-head__in">
+    <a class="brand" href="index.html" aria-label="MADAR — مدار">
+      <span class="brand__mark">MADAR</span><span class="brand__ar">مدار</span><span class="brand__dot"></span>
+    </a>
+    <nav class="nav" aria-label="<span class="ar">التنقل</span><span class="en">Primary</span>">
+      <a href="community.html"><span class="ar">الحي</span><span class="en">Community</span></a>
+      <a href="residences.html"><span class="ar">الوحدات</span><span class="en">Residences</span></a>
+      <a href="amenities.html"><span class="ar">المرافق</span><span class="en">Amenities</span></a>
+      <a href="location.html"><span class="ar">الموقع</span><span class="en">Location</span></a>
+      <a href="payment-plans.html"><span class="ar">الدفع</span><span class="en">Payment plans</span></a>
+      <a href="journal.html"><span class="ar">المجلة</span><span class="en">Journal</span></a>
+      <a href="about.html"><span class="ar">عن مدار</span><span class="en">About</span></a>
+      <a href="contact.html"><span class="ar">تواصل</span><span class="en">Contact</span></a>
+    </nav>
+    <div class="head-actions">
+      <button class="langbtn" type="button" aria-label="Switch to English"><span class="langbtn__label">EN</span></button>
+      <a class="btn btn--sm" href="register.html"><span class="ar">سجّل اهتمامك</span><span class="en">Register</span></a>
+      <button class="menubtn" type="button" aria-expanded="false" aria-label="<span class="ar">القائمة</span><span class="en">Menu</span>"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mnav" role="dialog" aria-modal="true" aria-label="<span class="ar">القائمة</span><span class="en">Menu</span>">
+  <div class="mnav__top">
+    <a class="brand" href="index.html"><span class="brand__mark">MADAR</span><span class="brand__ar">مدار</span></a>
+    <button class="btn btn--ghost btn--sm mnav__close" type="button"><span class="ar">إغلاق</span><span class="en">Close</span></button>
+  </div>
+  <a href="community.html"><span class="ar">الحي</span><span class="en">Community</span><small>01</small></a>
+  <a href="residences.html"><span class="ar">الوحدات</span><span class="en">Residences</span><small>02</small></a>
+  <a href="amenities.html"><span class="ar">المرافق</span><span class="en">Amenities</span><small>03</small></a>
+  <a href="location.html"><span class="ar">الموقع</span><span class="en">Location</span><small>04</small></a>
+  <a href="payment-plans.html"><span class="ar">الدفع</span><span class="en">Payment plans</span><small>05</small></a>
+  <a href="journal.html"><span class="ar">المجلة</span><span class="en">Journal</span><small>06</small></a>
+  <a href="about.html"><span class="ar">عن مدار</span><span class="en">About</span><small>07</small></a>
+  <a href="contact.html"><span class="ar">تواصل</span><span class="en">Contact</span><small>08</small></a>
+  <div class="mnav__foot">
+    <a class="btn btn--block" href="register.html"><span class="ar">سجّل اهتمامك</span><span class="en">Register interest</span></a>
+    <button class="langbtn" type="button"><span class="langbtn__label">EN</span></button>
+  </div>
+</div>
+<main id="main">
+
+<section class="hero">
+  <div class="hero__in">
+    <div>
+      <div class="eyebrow"><span class="ar">الرياض · حي النرجس · 2026</span><span class="en">Riyadh · Al Narjis · 2026</span></div>
+      <h1><span class="ar">مجتمع صُمّم قبل أن يُبنى.</span><span class="en">A community drawn before it was built.</span></h1>
+      <p class="lede" style="margin-top:20px"><span class="ar">ستة وأربعون وحدة بين فيلات وتاون هاوس، على أحد عشر هكتاراً في شمال الرياض. بدأنا بالطرق والحدائق والظل، قبل أن نرسم واجهة واحدة.</span><span class="en">Forty-six villas and townhouses across eleven hectares in north Riyadh. We started with the roads, the planting and the shade, before drawing a single facade.</span></p>
+      <div class="row" style="margin-top:26px">
+        <a class="btn" href="community.html"><span class="ar">استعرض المخطط العام</span><span class="en">Explore the masterplan</span></a>
+        <a class="linkarrow" href="residences.html"><span class="ar">الوحدات والأسعار</span><span class="en">Units and prices</span></a>
+      </div>
+      <dl class="hero__meta">
+        <div><dt><span class="ar">المساحة</span><span class="en">Site</span></dt><dd>11.4 <span class="ar">هكتار</span><span class="en">ha</span></dd></div>
+        <div><dt><span class="ar">الوحدات</span><span class="en">Units</span></dt><dd>46</dd></div>
+        <div><dt><span class="ar">التسليم</span><span class="en">Handover</span></dt><dd><span class="ar">الربع الرابع 2028</span><span class="en">Q4 2028</span></dd></div>
+      </dl>
+    </div>
+    <div class="hero__art reveal">
+      <svg viewBox="0 0 560 470" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fragment of the masterplan">
+    <rect width="560" height="470" fill="#E5DED1"/>
+    <g stroke="#14181A" stroke-opacity=".07">
+      <line x1="0" y1="0" x2="0" y2="470"/><line x1="40" y1="0" x2="40" y2="470"/><line x1="80" y1="0" x2="80" y2="470"/><line x1="120" y1="0" x2="120" y2="470"/><line x1="160" y1="0" x2="160" y2="470"/><line x1="200" y1="0" x2="200" y2="470"/><line x1="240" y1="0" x2="240" y2="470"/><line x1="280" y1="0" x2="280" y2="470"/><line x1="320" y1="0" x2="320" y2="470"/><line x1="360" y1="0" x2="360" y2="470"/><line x1="400" y1="0" x2="400" y2="470"/><line x1="440" y1="0" x2="440" y2="470"/><line x1="480" y1="0" x2="480" y2="470"/><line x1="520" y1="0" x2="520" y2="470"/><line x1="560" y1="0" x2="560" y2="470"/>
+      <line x1="0" y1="0" x2="560" y2="0"/><line x1="0" y1="40" x2="560" y2="40"/><line x1="0" y1="80" x2="560" y2="80"/><line x1="0" y1="120" x2="560" y2="120"/><line x1="0" y1="160" x2="560" y2="160"/><line x1="0" y1="200" x2="560" y2="200"/><line x1="0" y1="240" x2="560" y2="240"/><line x1="0" y1="280" x2="560" y2="280"/><line x1="0" y1="320" x2="560" y2="320"/><line x1="0" y1="360" x2="560" y2="360"/><line x1="0" y1="400" x2="560" y2="400"/><line x1="0" y1="440" x2="560" y2="440"/>
+    </g>
+    <path d="M 0 400 L 560 400" stroke="#14181A" stroke-opacity=".14" stroke-width="16"/>
+    <path d="M 320 400 L 320 40" stroke="#14181A" stroke-opacity=".14" stroke-width="14"/>
+    <g>
+      <rect x="40" y="60" width="120" height="110" fill="#1B3A32" fill-opacity=".13" stroke="#14181A" stroke-opacity=".45"/>
+      <rect x="66" y="86" width="68" height="58" fill="#1B3A32" fill-opacity=".22" stroke="#14181A" stroke-opacity=".3"/>
+      <text x="46" y="74" font-size="10" font-family="IBM Plex Mono, monospace" fill="#3B423E">P-01</text>
+      <text x="100" y="162" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="#7A5722">480 m²</text>
+    </g><g>
+      <rect x="176" y="60" width="120" height="110" fill="#1B3A32" fill-opacity=".13" stroke="#14181A" stroke-opacity=".45"/>
+      <rect x="202" y="86" width="68" height="58" fill="#1B3A32" fill-opacity=".22" stroke="#14181A" stroke-opacity=".3"/>
+      <text x="182" y="74" font-size="10" font-family="IBM Plex Mono, monospace" fill="#3B423E">P-02</text>
+      <text x="236" y="162" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="#7A5722">480 m²</text>
+    </g><g>
+      <rect x="40" y="190" width="120" height="110" fill="#1B3A32" fill-opacity=".13" stroke="#14181A" stroke-opacity=".45"/>
+      <rect x="66" y="216" width="68" height="58" fill="#1B3A32" fill-opacity=".22" stroke="#14181A" stroke-opacity=".3"/>
+      <text x="46" y="204" font-size="10" font-family="IBM Plex Mono, monospace" fill="#3B423E">P-03</text>
+      <text x="100" y="292" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="#7A5722">480 m²</text>
+    </g><g>
+      <rect x="176" y="190" width="120" height="110" fill="#1B3A32" fill-opacity=".13" stroke="#14181A" stroke-opacity=".45"/>
+      <rect x="202" y="216" width="68" height="58" fill="#1B3A32" fill-opacity=".22" stroke="#14181A" stroke-opacity=".3"/>
+      <text x="182" y="204" font-size="10" font-family="IBM Plex Mono, monospace" fill="#3B423E">P-04</text>
+      <text x="236" y="292" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="#7A5722">480 m²</text>
+    </g>
+    <g>
+      <path d="M 60 300 A 250 250 0 0 1 500 300" fill="none" stroke="#A8813F" stroke-dasharray="3 6" stroke-width="1.2"/>
+      <circle cx="430" cy="150" r="7" fill="#A8813F"/>
+      <text x="430" y="136" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="#7A5722">15:00</text>
+    </g>
+    <g transform="translate(526, 34)"><path d="M0 -13 L5 4 L0 0 L-5 4 Z" fill="#14181A"/><text x="0" y="16" text-anchor="middle" font-size="9" font-family="IBM Plex Mono, monospace" fill="#14181A">N</text></g>
+    <g transform="translate(40, 444)">
+      <line x1="0" y1="0" x2="60" y2="0" stroke="#14181A"/>
+      <line x1="0" y1="-4" x2="0" y2="4" stroke="#14181A"/><line x1="60" y1="-4" x2="60" y2="4" stroke="#14181A"/>
+      <text x="0" y="14" font-size="9" font-family="IBM Plex Mono, monospace" fill="#14181A">0</text>
+      <text x="60" y="14" text-anchor="end" font-size="9" font-family="IBM Plex Mono, monospace" fill="#14181A">20 m</text>
+    </g>
+  </svg>
+      <div class="hero__cap"><span class="small mono">MP-01 · 1:2000</span><span class="small"><span class="ar">قطاع من المخطط العام</span><span class="en">Fragment of the masterplan</span></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="facts">
+    <div><dt><span class="ar">المساحة</span><span class="en">Site area</span></dt><dd>11.4 <small><span class="ar">هكتار</span><span class="en">ha</span></small></dd></div>
+    <div><dt><span class="ar">الوحدات</span><span class="en">Units</span></dt><dd>46</dd></div>
+    <div><dt><span class="ar">المسطحات الخضراء</span><span class="en">Green</span></dt><dd>31<small>%</small></dd></div>
+    <div><dt><span class="ar">التسليم</span><span class="en">Handover</span></dt><dd style="font-size:clamp(1rem,1.8vw,1.4rem)"><span class="ar">الربع الرابع 2028</span><span class="en">Q4 2028</span></dd></div>
+  </div></div>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="stack reveal">
+      <div class="eyebrow"><span class="ar">الفكرة</span><span class="en">The idea</span></div>
+      <h2><span class="ar">الظل أولاً، ثم الواجهة.</span><span class="en">Shade first, then the facade.</span></h2>
+      <p class="lede"><span class="ar">في الرياض، الفرق بين حي جيد وحي متعب هو الظل. رتّبنا الكتل بحيث يقع ظل الفيلات على ممر المشاة بين الثانية والنصف والخامسة عصراً، وزرعنا الأشجار على الجانب الغربي من الممر لا الشرقي.</span><span class="en">In Riyadh the difference between a good neighbourhood and a tiring one is shade. We arranged the blocks so the villa mass throws shade across the pedestrian route between half past two and five, and planted the trees on the western side of that route, not the eastern.</span></p>
+      <p class="small"><span class="ar">المسطحات الخضراء 31٪ من الموقع، والكثافة 6٫7 وحدة في الهكتار، أي أقل من نصف ما يسمح به التنظيم في المنطقة.</span><span class="en">Green cover is 31% of the site and density is 6.7 units per hectare, under half what the zoning allows here.</span></p>
+      <a class="linkarrow" href="journal.html#shade"><span class="ar">اقرأ دراسة الظل</span><span class="en">Read the shadow study</span></a>
+    </div>
+    <div class="stack reveal d1">
+      <div class="figure">
+        <div id="sun"></div>
+        <figcaption><span><span class="ar">دراسة الشمس والظل · كتلة نموذجية</span><span class="en">Sun and shadow study · typical block</span></span><span class="mono" id="sun-out">15:00</span></figcaption>
+      </div>
+      <div class="field">
+        <label for="sun-range"><span><span class="ar">الساعة</span><span class="en">Hour</span></span></label>
+        <input id="sun-range" type="range" min="7" max="18" step="0.5" value="15" aria-label="<span class="ar">ساعة دراسة الظل</span><span class="en">Shadow study hour</span>">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper2">
+  <div class="wrap stack">
+    <div class="row" style="justify-content:space-between;align-items:end">
+      <div class="stack-sm">
+        <div class="eyebrow"><span class="ar">المواد</span><span class="en">Materials</span></div>
+        <h2><span class="ar">خمس مواد، لا أكثر.</span><span class="en">Five materials, no more.</span></h2>
+      </div>
+      <p class="small" style="max-width:38ch;margin:0"><span class="ar">كل مادة في الموقع مختارة لسبب مناخي أو إنشائي، لا لصورة.</span><span class="en">Every material on site is there for a climatic or structural reason, not for a photograph.</span></p>
+    </div>
+    <div class="mats"><div class="mat"><div class="mat__chip"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect width="200" height="200" fill="#D9CFBC"/>
+    <g opacity=".55"><line x1="0" y1="0" x2="200" y2="6" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="13" x2="200" y2="19" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="26" x2="200" y2="32" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="39" x2="200" y2="45" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="52" x2="200" y2="58" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="65" x2="200" y2="71" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="78" x2="200" y2="84" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="91" x2="200" y2="97" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="104" x2="200" y2="110" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="117" x2="200" y2="123" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="130" x2="200" y2="136" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="143" x2="200" y2="149" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="156" x2="200" y2="162" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="169" x2="200" y2="175" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="182" x2="200" y2="188" stroke="#B9AB92" stroke-width=".7" opacity=".5"/><line x1="0" y1="195" x2="200" y2="201" stroke="#B9AB92" stroke-width=".7" opacity=".5"/></g>
+    <circle cx="137.1" cy="126.6" r="0.9" fill="#14181A" opacity="0.029"/><circle cx="120.0" cy="199.2" r="1.4" fill="#14181A" opacity="0.000"/><circle cx="116.2" cy="186.2" r="1.2" fill="#14181A" opacity="0.029"/><circle cx="131.1" cy="2.8" r="1.1" fill="#14181A" opacity="0.024"/><circle cx="186.7" cy="121.9" r="3.0" fill="#14181A" opacity="0.006"/><circle cx="178.0" cy="56.2" r="2.0" fill="#14181A" opacity="0.010"/><circle cx="193.9" cy="165.2" r="1.4" fill="#14181A" opacity="0.042"/><circle cx="191.0" cy="165.9" r="2.7" fill="#14181A" opacity="0.042"/><circle cx="162.9" cy="175.2" r="0.4" fill="#14181A" opacity="0.001"/><circle cx="194.9" cy="161.4" r="2.5" fill="#14181A" opacity="0.004"/><circle cx="44.0" cy="133.4" r="2.9" fill="#14181A" opacity="0.032"/><circle cx="136.3" cy="46.2" r="1.9" fill="#14181A" opacity="0.049"/><circle cx="120.9" cy="49.8" r="1.8" fill="#14181A" opacity="0.069"/><circle cx="172.5" cy="160.5" r="1.1" fill="#14181A" opacity="0.017"/><circle cx="81.5" cy="82.4" r="3.3" fill="#14181A" opacity="0.025"/><circle cx="23.9" cy="156.8" r="0.8" fill="#14181A" opacity="0.018"/><circle cx="151.0" cy="68.6" r="0.4" fill="#14181A" opacity="0.043"/><circle cx="188.4" cy="187.2" r="1.9" fill="#14181A" opacity="0.028"/><circle cx="87.7" cy="69.6" r="2.3" fill="#14181A" opacity="0.029"/><circle cx="18.1" cy="104.7" r="2.8" fill="#14181A" opacity="0.035"/><circle cx="41.3" cy="126.7" r="2.7" fill="#14181A" opacity="0.017"/><circle cx="58.9" cy="75.2" r="2.5" fill="#14181A" opacity="0.019"/><circle cx="73.3" cy="30.8" r="3.2" fill="#14181A" opacity="0.026"/><circle cx="52.6" cy="3.5" r="1.9" fill="#14181A" opacity="0.006"/><circle cx="140.4" cy="103.7" r="3.0" fill="#14181A" opacity="0.048"/><circle cx="1.0" cy="171.0" r="0.8" fill="#14181A" opacity="0.026"/><circle cx="140.3" cy="192.5" r="2.2" fill="#14181A" opacity="0.023"/><circle cx="93.4" cy="85.7" r="2.7" fill="#14181A" opacity="0.064"/><circle cx="19.7" cy="76.1" r="3.3" fill="#14181A" opacity="0.005"/><circle cx="95.5" cy="146.1" r="3.3" fill="#14181A" opacity="0.063"/><circle cx="145.2" cy="84.6" r="2.9" fill="#14181A" opacity="0.045"/><circle cx="1.5" cy="115.2" r="1.3" fill="#14181A" opacity="0.062"/><circle cx="136.1" cy="130.4" r="2.7" fill="#14181A" opacity="0.047"/><circle cx="148.9" cy="9.8" r="2.5" fill="#14181A" opacity="0.033"/><circle cx="160.6" cy="152.8" r="2.0" fill="#14181A" opacity="0.047"/><circle cx="194.9" cy="199.9" r="1.2" fill="#14181A" opacity="0.057"/><circle cx="93.9" cy="174.7" r="2.4" fill="#14181A" opacity="0.046"/><circle cx="156.3" cy="121.9" r="2.5" fill="#14181A" opacity="0.069"/><circle cx="138.7" cy="171.2" r="0.8" fill="#14181A" opacity="0.044"/><circle cx="111.3" cy="4.0" r="0.9" fill="#14181A" opacity="0.009"/><circle cx="108.4" cy="151.9" r="1.1" fill="#14181A" opacity="0.067"/><circle cx="163.8" cy="4.3" r="3.0" fill="#14181A" opacity="0.029"/><circle cx="172.9" cy="54.6" r="0.7" fill="#14181A" opacity="0.028"/><circle cx="70.7" cy="160.9" r="1.0" fill="#14181A" opacity="0.055"/><circle cx="67.1" cy="52.0" r="2.9" fill="#14181A" opacity="0.006"/><circle cx="130.9" cy="154.7" r="0.9" fill="#14181A" opacity="0.042"/>
+    <rect x="8" y="8" width="184" height="184" fill="none" stroke="#B9AB92" stroke-opacity=".5"/>
+  </svg></div>
+      <div class="mat__lab"><b><span class="ar">حجر جيري رياضي</span><span class="en">Riyadh limestone</span></b><span>ST-01</span></div></div><div class="mat"><div class="mat__chip"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect width="200" height="200" fill="#C9C4BA"/>
+    <g opacity=".55"><line x1="0" y1="0" x2="200" y2="6" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="13" x2="200" y2="19" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="26" x2="200" y2="32" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="39" x2="200" y2="45" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="52" x2="200" y2="58" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="65" x2="200" y2="71" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="78" x2="200" y2="84" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="91" x2="200" y2="97" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="104" x2="200" y2="110" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="117" x2="200" y2="123" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="130" x2="200" y2="136" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="143" x2="200" y2="149" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="156" x2="200" y2="162" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="169" x2="200" y2="175" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="182" x2="200" y2="188" stroke="#A9A296" stroke-width=".7" opacity=".5"/><line x1="0" y1="195" x2="200" y2="201" stroke="#A9A296" stroke-width=".7" opacity=".5"/></g>
+    <circle cx="60.7" cy="39.8" r="2.4" fill="#14181A" opacity="0.020"/><circle cx="92.9" cy="150.7" r="3.4" fill="#14181A" opacity="0.000"/><circle cx="197.6" cy="57.3" r="0.5" fill="#14181A" opacity="0.002"/><circle cx="94.1" cy="104.3" r="2.4" fill="#14181A" opacity="0.015"/><circle cx="184.7" cy="124.4" r="1.9" fill="#14181A" opacity="0.047"/><circle cx="95.7" cy="66.4" r="2.9" fill="#14181A" opacity="0.020"/><circle cx="43.1" cy="40.0" r="0.4" fill="#14181A" opacity="0.046"/><circle cx="88.0" cy="31.9" r="2.8" fill="#14181A" opacity="0.016"/><circle cx="197.7" cy="194.6" r="1.0" fill="#14181A" opacity="0.014"/><circle cx="78.5" cy="62.7" r="1.1" fill="#14181A" opacity="0.013"/><circle cx="194.8" cy="98.7" r="0.6" fill="#14181A" opacity="0.050"/><circle cx="40.9" cy="21.9" r="3.2" fill="#14181A" opacity="0.019"/><circle cx="181.6" cy="23.8" r="2.4" fill="#14181A" opacity="0.025"/><circle cx="25.8" cy="21.7" r="2.9" fill="#14181A" opacity="0.042"/><circle cx="149.7" cy="156.0" r="3.0" fill="#14181A" opacity="0.009"/><circle cx="35.3" cy="182.3" r="3.3" fill="#14181A" opacity="0.048"/><circle cx="139.4" cy="62.1" r="3.1" fill="#14181A" opacity="0.006"/><circle cx="58.8" cy="105.2" r="2.3" fill="#14181A" opacity="0.010"/><circle cx="7.6" cy="67.7" r="1.9" fill="#14181A" opacity="0.070"/><circle cx="71.9" cy="57.1" r="1.6" fill="#14181A" opacity="0.047"/><circle cx="157.8" cy="148.9" r="2.3" fill="#14181A" opacity="0.014"/><circle cx="198.0" cy="67.6" r="1.4" fill="#14181A" opacity="0.030"/><circle cx="32.9" cy="135.1" r="1.9" fill="#14181A" opacity="0.060"/><circle cx="31.9" cy="139.0" r="1.3" fill="#14181A" opacity="0.042"/><circle cx="170.0" cy="25.5" r="2.3" fill="#14181A" opacity="0.038"/><circle cx="126.1" cy="168.2" r="0.9" fill="#14181A" opacity="0.029"/><circle cx="18.0" cy="17.4" r="3.2" fill="#14181A" opacity="0.002"/><circle cx="39.8" cy="181.9" r="1.4" fill="#14181A" opacity="0.022"/><circle cx="117.8" cy="47.3" r="2.8" fill="#14181A" opacity="0.033"/><circle cx="150.0" cy="83.5" r="0.6" fill="#14181A" opacity="0.044"/><circle cx="45.0" cy="44.3" r="1.8" fill="#14181A" opacity="0.063"/><circle cx="25.7" cy="113.2" r="0.5" fill="#14181A" opacity="0.029"/><circle cx="114.5" cy="96.5" r="0.6" fill="#14181A" opacity="0.001"/><circle cx="163.7" cy="19.9" r="2.8" fill="#14181A" opacity="0.043"/><circle cx="48.6" cy="128.8" r="1.3" fill="#14181A" opacity="0.019"/><circle cx="87.9" cy="146.5" r="2.1" fill="#14181A" opacity="0.044"/><circle cx="6.9" cy="94.5" r="2.0" fill="#14181A" opacity="0.021"/><circle cx="10.3" cy="26.4" r="2.9" fill="#14181A" opacity="0.008"/><circle cx="178.7" cy="78.9" r="1.8" fill="#14181A" opacity="0.044"/><circle cx="55.3" cy="94.0" r="0.5" fill="#14181A" opacity="0.007"/><circle cx="138.4" cy="114.7" r="2.1" fill="#14181A" opacity="0.054"/><circle cx="45.2" cy="106.7" r="2.0" fill="#14181A" opacity="0.032"/><circle cx="162.6" cy="111.0" r="2.6" fill="#14181A" opacity="0.035"/><circle cx="50.0" cy="79.3" r="1.6" fill="#14181A" opacity="0.046"/><circle cx="110.9" cy="94.4" r="2.9" fill="#14181A" opacity="0.041"/><circle cx="98.0" cy="131.8" r="1.3" fill="#14181A" opacity="0.060"/>
+    <rect x="8" y="8" width="184" height="184" fill="none" stroke="#A9A296" stroke-opacity=".5"/>
+  </svg></div>
+      <div class="mat__lab"><b><span class="ar">خرسانة مصبوغة</span><span class="en">Pigmented concrete</span></b><span>CN-02</span></div></div><div class="mat"><div class="mat__chip"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect width="200" height="200" fill="#1B3A32"/>
+    <g opacity=".55"><line x1="0" y1="0" x2="200" y2="6" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="13" x2="200" y2="19" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="26" x2="200" y2="32" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="39" x2="200" y2="45" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="52" x2="200" y2="58" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="65" x2="200" y2="71" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="78" x2="200" y2="84" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="91" x2="200" y2="97" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="104" x2="200" y2="110" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="117" x2="200" y2="123" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="130" x2="200" y2="136" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="143" x2="200" y2="149" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="156" x2="200" y2="162" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="169" x2="200" y2="175" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="182" x2="200" y2="188" stroke="#2E5347" stroke-width=".7" opacity=".5"/><line x1="0" y1="195" x2="200" y2="201" stroke="#2E5347" stroke-width=".7" opacity=".5"/></g>
+    <circle cx="33.8" cy="141.8" r="1.3" fill="#14181A" opacity="0.010"/><circle cx="143.6" cy="40.7" r="1.6" fill="#14181A" opacity="0.025"/><circle cx="195.8" cy="27.0" r="2.1" fill="#14181A" opacity="0.069"/><circle cx="39.5" cy="110.3" r="1.6" fill="#14181A" opacity="0.063"/><circle cx="128.2" cy="26.2" r="3.1" fill="#14181A" opacity="0.051"/><circle cx="133.3" cy="186.4" r="3.2" fill="#14181A" opacity="0.036"/><circle cx="118.5" cy="3.8" r="2.7" fill="#14181A" opacity="0.030"/><circle cx="0.0" cy="57.4" r="2.7" fill="#14181A" opacity="0.022"/><circle cx="74.6" cy="12.5" r="1.3" fill="#14181A" opacity="0.006"/><circle cx="40.1" cy="63.1" r="1.6" fill="#14181A" opacity="0.030"/><circle cx="188.4" cy="110.3" r="3.3" fill="#14181A" opacity="0.056"/><circle cx="99.1" cy="143.7" r="1.2" fill="#14181A" opacity="0.019"/><circle cx="10.5" cy="141.1" r="3.3" fill="#14181A" opacity="0.030"/><circle cx="98.6" cy="51.2" r="1.6" fill="#14181A" opacity="0.017"/><circle cx="138.5" cy="77.0" r="1.9" fill="#14181A" opacity="0.064"/><circle cx="80.9" cy="122.9" r="1.3" fill="#14181A" opacity="0.067"/><circle cx="117.2" cy="123.5" r="2.4" fill="#14181A" opacity="0.003"/><circle cx="65.4" cy="18.1" r="0.5" fill="#14181A" opacity="0.018"/><circle cx="151.6" cy="187.1" r="2.1" fill="#14181A" opacity="0.067"/><circle cx="117.8" cy="16.6" r="3.1" fill="#14181A" opacity="0.032"/><circle cx="32.4" cy="105.2" r="2.4" fill="#14181A" opacity="0.066"/><circle cx="31.9" cy="80.4" r="0.7" fill="#14181A" opacity="0.034"/><circle cx="73.4" cy="38.9" r="2.2" fill="#14181A" opacity="0.009"/><circle cx="23.3" cy="77.2" r="0.4" fill="#14181A" opacity="0.024"/><circle cx="62.7" cy="27.9" r="0.7" fill="#14181A" opacity="0.028"/><circle cx="36.5" cy="166.9" r="1.9" fill="#14181A" opacity="0.017"/><circle cx="24.8" cy="108.2" r="2.0" fill="#14181A" opacity="0.011"/><circle cx="63.9" cy="150.4" r="2.7" fill="#14181A" opacity="0.019"/><circle cx="196.4" cy="192.0" r="1.4" fill="#14181A" opacity="0.034"/><circle cx="77.2" cy="180.7" r="1.8" fill="#14181A" opacity="0.045"/><circle cx="14.3" cy="110.7" r="0.9" fill="#14181A" opacity="0.062"/><circle cx="172.0" cy="37.2" r="3.1" fill="#14181A" opacity="0.034"/><circle cx="115.5" cy="19.4" r="0.9" fill="#14181A" opacity="0.047"/><circle cx="123.9" cy="161.6" r="3.3" fill="#14181A" opacity="0.015"/><circle cx="150.6" cy="164.9" r="1.8" fill="#14181A" opacity="0.056"/><circle cx="158.3" cy="57.0" r="3.2" fill="#14181A" opacity="0.030"/><circle cx="8.6" cy="15.5" r="1.0" fill="#14181A" opacity="0.026"/><circle cx="131.3" cy="49.1" r="3.2" fill="#14181A" opacity="0.031"/><circle cx="55.2" cy="154.0" r="2.7" fill="#14181A" opacity="0.044"/><circle cx="124.5" cy="10.0" r="2.1" fill="#14181A" opacity="0.021"/><circle cx="183.0" cy="132.2" r="1.0" fill="#14181A" opacity="0.037"/><circle cx="51.0" cy="44.5" r="2.6" fill="#14181A" opacity="0.025"/><circle cx="74.7" cy="89.1" r="1.0" fill="#14181A" opacity="0.062"/><circle cx="75.3" cy="139.2" r="3.4" fill="#14181A" opacity="0.039"/><circle cx="77.8" cy="130.2" r="1.2" fill="#14181A" opacity="0.008"/><circle cx="44.3" cy="173.5" r="0.9" fill="#14181A" opacity="0.004"/>
+    <rect x="8" y="8" width="184" height="184" fill="none" stroke="#2E5347" stroke-opacity=".5"/>
+  </svg></div>
+      <div class="mat__lab"><b><span class="ar">أخضر داكن</span><span class="en">Deep green</span></b><span>PT-03</span></div></div><div class="mat"><div class="mat__chip"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect width="200" height="200" fill="#A8813F"/>
+    <g opacity=".55"><line x1="0" y1="0" x2="200" y2="6" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="13" x2="200" y2="19" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="26" x2="200" y2="32" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="39" x2="200" y2="45" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="52" x2="200" y2="58" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="65" x2="200" y2="71" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="78" x2="200" y2="84" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="91" x2="200" y2="97" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="104" x2="200" y2="110" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="117" x2="200" y2="123" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="130" x2="200" y2="136" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="143" x2="200" y2="149" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="156" x2="200" y2="162" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="169" x2="200" y2="175" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="182" x2="200" y2="188" stroke="#C9A96A" stroke-width=".7" opacity=".5"/><line x1="0" y1="195" x2="200" y2="201" stroke="#C9A96A" stroke-width=".7" opacity=".5"/></g>
+    <circle cx="33.4" cy="51.1" r="0.8" fill="#14181A" opacity="0.050"/><circle cx="77.1" cy="93.0" r="2.9" fill="#14181A" opacity="0.014"/><circle cx="87.1" cy="169.5" r="0.9" fill="#14181A" opacity="0.050"/><circle cx="62.7" cy="158.5" r="0.6" fill="#14181A" opacity="0.053"/><circle cx="175.0" cy="11.0" r="1.8" fill="#14181A" opacity="0.016"/><circle cx="42.3" cy="23.6" r="2.1" fill="#14181A" opacity="0.012"/><circle cx="1.1" cy="162.0" r="3.2" fill="#14181A" opacity="0.030"/><circle cx="190.2" cy="40.1" r="3.4" fill="#14181A" opacity="0.026"/><circle cx="111.3" cy="6.1" r="2.5" fill="#14181A" opacity="0.007"/><circle cx="183.5" cy="41.1" r="2.4" fill="#14181A" opacity="0.066"/><circle cx="55.9" cy="20.6" r="1.0" fill="#14181A" opacity="0.000"/><circle cx="95.1" cy="144.6" r="2.1" fill="#14181A" opacity="0.021"/><circle cx="112.7" cy="187.0" r="2.4" fill="#14181A" opacity="0.033"/><circle cx="48.1" cy="69.6" r="1.5" fill="#14181A" opacity="0.019"/><circle cx="173.3" cy="112.4" r="1.2" fill="#14181A" opacity="0.027"/><circle cx="33.9" cy="164.2" r="2.0" fill="#14181A" opacity="0.068"/><circle cx="192.6" cy="65.3" r="2.0" fill="#14181A" opacity="0.029"/><circle cx="91.9" cy="147.3" r="1.8" fill="#14181A" opacity="0.061"/><circle cx="199.3" cy="121.8" r="2.6" fill="#14181A" opacity="0.044"/><circle cx="52.6" cy="161.4" r="2.7" fill="#14181A" opacity="0.029"/><circle cx="70.3" cy="26.2" r="1.9" fill="#14181A" opacity="0.022"/><circle cx="42.2" cy="139.2" r="1.7" fill="#14181A" opacity="0.048"/><circle cx="66.7" cy="163.0" r="1.5" fill="#14181A" opacity="0.018"/><circle cx="150.2" cy="81.8" r="1.2" fill="#14181A" opacity="0.040"/><circle cx="133.0" cy="41.3" r="1.1" fill="#14181A" opacity="0.011"/><circle cx="59.9" cy="49.7" r="1.4" fill="#14181A" opacity="0.013"/><circle cx="158.0" cy="92.7" r="1.3" fill="#14181A" opacity="0.038"/><circle cx="40.5" cy="66.5" r="1.2" fill="#14181A" opacity="0.040"/><circle cx="198.9" cy="180.5" r="2.3" fill="#14181A" opacity="0.058"/><circle cx="102.4" cy="134.7" r="3.4" fill="#14181A" opacity="0.052"/><circle cx="67.5" cy="22.5" r="0.5" fill="#14181A" opacity="0.058"/><circle cx="114.9" cy="164.5" r="1.0" fill="#14181A" opacity="0.004"/><circle cx="79.1" cy="125.1" r="0.4" fill="#14181A" opacity="0.031"/><circle cx="85.9" cy="14.6" r="0.6" fill="#14181A" opacity="0.060"/><circle cx="163.8" cy="31.3" r="2.0" fill="#14181A" opacity="0.057"/><circle cx="4.8" cy="45.6" r="3.2" fill="#14181A" opacity="0.035"/><circle cx="140.4" cy="79.8" r="0.9" fill="#14181A" opacity="0.045"/><circle cx="47.6" cy="186.3" r="0.6" fill="#14181A" opacity="0.041"/><circle cx="152.5" cy="77.9" r="0.9" fill="#14181A" opacity="0.064"/><circle cx="144.3" cy="112.2" r="2.1" fill="#14181A" opacity="0.040"/><circle cx="67.8" cy="85.6" r="1.8" fill="#14181A" opacity="0.065"/><circle cx="108.9" cy="136.3" r="1.4" fill="#14181A" opacity="0.050"/><circle cx="38.7" cy="113.5" r="3.3" fill="#14181A" opacity="0.039"/><circle cx="132.2" cy="12.6" r="2.9" fill="#14181A" opacity="0.023"/><circle cx="26.9" cy="132.0" r="2.8" fill="#14181A" opacity="0.067"/><circle cx="37.0" cy="52.5" r="1.4" fill="#14181A" opacity="0.015"/>
+    <rect x="8" y="8" width="184" height="184" fill="none" stroke="#C9A96A" stroke-opacity=".5"/>
+  </svg></div>
+      <div class="mat__lab"><b><span class="ar">برونز مصقول</span><span class="en">Brushed brass</span></b><span>MT-04</span></div></div><div class="mat"><div class="mat__chip"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect width="200" height="200" fill="#B08A5C"/>
+    <g opacity=".55"><line x1="0" y1="0" x2="200" y2="6" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="13" x2="200" y2="19" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="26" x2="200" y2="32" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="39" x2="200" y2="45" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="52" x2="200" y2="58" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="65" x2="200" y2="71" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="78" x2="200" y2="84" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="91" x2="200" y2="97" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="104" x2="200" y2="110" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="117" x2="200" y2="123" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="130" x2="200" y2="136" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="143" x2="200" y2="149" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="156" x2="200" y2="162" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="169" x2="200" y2="175" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="182" x2="200" y2="188" stroke="#8C6A40" stroke-width=".7" opacity=".5"/><line x1="0" y1="195" x2="200" y2="201" stroke="#8C6A40" stroke-width=".7" opacity=".5"/></g>
+    <circle cx="83.0" cy="39.9" r="1.2" fill="#14181A" opacity="0.049"/><circle cx="154.9" cy="31.7" r="2.1" fill="#14181A" opacity="0.039"/><circle cx="3.8" cy="68.0" r="3.2" fill="#14181A" opacity="0.002"/><circle cx="45.1" cy="62.9" r="1.5" fill="#14181A" opacity="0.040"/><circle cx="120.6" cy="110.2" r="1.1" fill="#14181A" opacity="0.047"/><circle cx="162.3" cy="133.4" r="1.6" fill="#14181A" opacity="0.017"/><circle cx="27.3" cy="51.0" r="0.6" fill="#14181A" opacity="0.010"/><circle cx="5.2" cy="199.5" r="3.1" fill="#14181A" opacity="0.058"/><circle cx="153.4" cy="4.5" r="2.3" fill="#14181A" opacity="0.056"/><circle cx="61.5" cy="140.1" r="1.2" fill="#14181A" opacity="0.004"/><circle cx="98.9" cy="66.9" r="3.1" fill="#14181A" opacity="0.060"/><circle cx="48.7" cy="90.6" r="1.7" fill="#14181A" opacity="0.052"/><circle cx="80.9" cy="130.3" r="2.7" fill="#14181A" opacity="0.012"/><circle cx="67.5" cy="38.0" r="1.4" fill="#14181A" opacity="0.039"/><circle cx="93.9" cy="159.8" r="0.5" fill="#14181A" opacity="0.027"/><circle cx="68.0" cy="79.2" r="0.4" fill="#14181A" opacity="0.057"/><circle cx="182.0" cy="133.3" r="1.6" fill="#14181A" opacity="0.063"/><circle cx="28.2" cy="142.2" r="2.5" fill="#14181A" opacity="0.018"/><circle cx="23.5" cy="43.0" r="3.3" fill="#14181A" opacity="0.000"/><circle cx="44.7" cy="168.5" r="2.3" fill="#14181A" opacity="0.002"/><circle cx="28.3" cy="160.4" r="2.5" fill="#14181A" opacity="0.009"/><circle cx="136.9" cy="159.6" r="2.0" fill="#14181A" opacity="0.041"/><circle cx="147.6" cy="162.5" r="3.0" fill="#14181A" opacity="0.002"/><circle cx="162.3" cy="84.6" r="1.0" fill="#14181A" opacity="0.056"/><circle cx="196.2" cy="121.9" r="3.2" fill="#14181A" opacity="0.010"/><circle cx="45.3" cy="51.2" r="2.2" fill="#14181A" opacity="0.069"/><circle cx="87.2" cy="158.6" r="2.1" fill="#14181A" opacity="0.068"/><circle cx="118.2" cy="138.8" r="0.8" fill="#14181A" opacity="0.009"/><circle cx="179.4" cy="154.2" r="1.3" fill="#14181A" opacity="0.031"/><circle cx="175.1" cy="94.5" r="1.2" fill="#14181A" opacity="0.001"/><circle cx="137.0" cy="129.1" r="0.8" fill="#14181A" opacity="0.038"/><circle cx="37.0" cy="90.6" r="1.4" fill="#14181A" opacity="0.042"/><circle cx="101.7" cy="81.9" r="2.8" fill="#14181A" opacity="0.052"/><circle cx="31.4" cy="146.2" r="0.8" fill="#14181A" opacity="0.022"/><circle cx="177.8" cy="91.4" r="3.1" fill="#14181A" opacity="0.052"/><circle cx="182.3" cy="9.6" r="3.3" fill="#14181A" opacity="0.034"/><circle cx="29.1" cy="80.9" r="3.3" fill="#14181A" opacity="0.006"/><circle cx="114.6" cy="104.5" r="0.6" fill="#14181A" opacity="0.055"/><circle cx="188.9" cy="45.3" r="0.7" fill="#14181A" opacity="0.065"/><circle cx="69.5" cy="138.1" r="1.1" fill="#14181A" opacity="0.056"/><circle cx="82.4" cy="140.3" r="2.6" fill="#14181A" opacity="0.061"/><circle cx="33.2" cy="171.8" r="2.9" fill="#14181A" opacity="0.041"/><circle cx="161.0" cy="35.0" r="2.8" fill="#14181A" opacity="0.059"/><circle cx="178.2" cy="154.2" r="1.0" fill="#14181A" opacity="0.024"/><circle cx="150.0" cy="125.5" r="1.1" fill="#14181A" opacity="0.069"/><circle cx="16.3" cy="117.1" r="0.6" fill="#14181A" opacity="0.011"/>
+    <rect x="8" y="8" width="184" height="184" fill="none" stroke="#8C6A40" stroke-opacity=".5"/>
+  </svg></div>
+      <div class="mat__lab"><b><span class="ar">بلوط معالج</span><span class="en">Treated oak</span></b><span>WD-05</span></div></div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split" style="align-items:end">
+    <div class="stack-sm reveal">
+      <div class="eyebrow"><span class="ar">المخطط العام</span><span class="en">Masterplan</span></div>
+      <h2><span class="ar">46 قطعة، بوابة واحدة، ثلاث حدائق.</span><span class="en">46 plots, one gate, three parks.</span></h2>
+    </div>
+    <div class="stack-sm">
+      <p class="small" style="margin:0"><span class="ar">المخطط تفاعلي: مرّر على أي قطعة لترى نوعها ومساحتها ونطاق سعرها، أو صفِّ القطع حسب النوع والسعر والتوافر. القطع غير المطابقة تُخفَّت ولا تُحذف، ليبقى شكل الحي مقروءاً.</span><span class="en">The plan is interactive: hover any plot for its type, area and price band, or filter by type, price and availability. Plots that do not match dim rather than disappear, so the shape of the community stays legible.</span></p>
+      <a class="btn btn--ghost" href="community.html"><span class="ar">افتح المخطط</span><span class="en">Open the masterplan</span></a>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:28px">
+    <div class="figure reveal"><svg viewBox="-26 -26 432 312" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MADAR masterplan" class="mp-svg"><defs>
+    <pattern id="mp-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#14181A" stroke-width="1" opacity=".18"/>
+    </pattern>
+    <pattern id="mp-green" width="9" height="9" patternUnits="userSpaceOnUse">
+      <rect width="9" height="9" fill="#1B3A32" opacity=".07"/>
+      <circle cx="4.5" cy="4.5" r="1.1" fill="#1B3A32" opacity=".22"/>
+    </pattern>
+    <pattern id="mp-sold" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#14181A" stroke-width="1.6" opacity=".38"/>
+    </pattern>
+  </defs><rect x="-26" y="-26" width="432" height="312" fill="#EDE8DF"/><rect x="196" y="26" width="84" height="88" fill="url(#mp-green)" stroke="#1B3A32" stroke-opacity=".22" stroke-width=".5"/><text x="238" y="70" text-anchor="middle" class="mp-label-green"><tspan class="ar">الحديقة المركزية</tspan><tspan class="en">Central park</tspan></text><rect x="36" y="132" width="60" height="44" fill="url(#mp-green)" stroke="#1B3A32" stroke-opacity=".22" stroke-width=".5"/><text x="66" y="154" text-anchor="middle" class="mp-label-green"><tspan class="ar">حديقة الحي</tspan><tspan class="en">Neighbourhood garden</tspan></text><rect x="300" y="132" width="56" height="96" fill="url(#mp-green)" stroke="#1B3A32" stroke-opacity=".22" stroke-width=".5"/><text x="328" y="180" text-anchor="middle" class="mp-label-green"><tspan class="ar">وادي الظل</tspan><tspan class="en">Shade wadi</tspan></text><polygon points="12,12 368,12 368,248 12,248" fill="none" stroke="#14181A" stroke-width="1.6"/><rect x="176" y="12" width="16" height="236" fill="#DCD3C3" stroke="#14181A" stroke-opacity=".16" stroke-width=".4"/><line x1="184" y1="20" x2="184" y2="26" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="32" x2="184" y2="38" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="44" x2="184" y2="50" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="56" x2="184" y2="62" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="68" x2="184" y2="74" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="80" x2="184" y2="86" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="92" x2="184" y2="98" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="104" x2="184" y2="110" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="116" x2="184" y2="122" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="128" x2="184" y2="134" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="140" x2="184" y2="146" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="152" x2="184" y2="158" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="164" x2="184" y2="170" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="176" x2="184" y2="182" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="188" x2="184" y2="194" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="200" x2="184" y2="206" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="212" x2="184" y2="218" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="224" x2="184" y2="230" stroke="#EDE8DF" stroke-width=".9"/><line x1="184" y1="236" x2="184" y2="242" stroke="#EDE8DF" stroke-width=".9"/><rect x="12" y="118" width="356" height="12" fill="#DCD3C3" stroke="#14181A" stroke-opacity=".16" stroke-width=".4"/><rect x="28" y="28" width="340" height="10" fill="#DCD3C3" stroke="#14181A" stroke-opacity=".16" stroke-width=".4"/><rect x="28" y="232" width="340" height="10" fill="#DCD3C3" stroke="#14181A" stroke-opacity=".16" stroke-width=".4"/><g class="mp-amenity">
+      <rect x="292" y="26" width="34" height="40" fill="#14181A" fill-opacity=".08" stroke="#14181A" stroke-width=".8"/>
+      <text x="309" y="47" text-anchor="middle" class="mp-label-amenity"><tspan class="ar">المسجد</tspan><tspan class="en">Mosque</tspan></text>
+    </g><g class="mp-amenity">
+      <rect x="200" y="150" width="76" height="56" fill="#14181A" fill-opacity=".08" stroke="#14181A" stroke-width=".8"/>
+      <text x="238" y="179" text-anchor="middle" class="mp-label-amenity"><tspan class="ar">المدرسة</tspan><tspan class="en">School</tspan></text>
+    </g><g class="mp-amenity">
+      <rect x="132" y="150" width="34" height="40" fill="#14181A" fill-opacity=".08" stroke="#14181A" stroke-width=".8"/>
+      <text x="149" y="171" text-anchor="middle" class="mp-label-amenity"><tspan class="ar">المسبح والنادي</tspan><tspan class="en">Pool &amp; club</tspan></text>
+    </g><g class="mp-amenity">
+      <rect x="132" y="196" width="34" height="30" fill="#14181A" fill-opacity=".08" stroke="#14181A" stroke-width=".8"/>
+      <text x="149" y="212" text-anchor="middle" class="mp-label-amenity"><tspan class="ar">المتاجر</tspan><tspan class="en">Retail strip</tspan></text>
+    </g><g class="mp-amenity">
+      <rect x="36" y="196" width="60" height="30" fill="#14181A" fill-opacity=".08" stroke="#14181A" stroke-width=".8"/>
+      <text x="66" y="212" text-anchor="middle" class="mp-label-amenity"><tspan class="ar">مواقف الزوار</tspan><tspan class="en">Visitor parking</tspan></text>
+    </g><g class="plot" data-id="A-01" data-type="villa-a" data-band="b3" data-status="available" tabindex="0" role="button"
+      aria-label="A-01 · V-A · 4BR · 480m² · available">
+      <rect class="plot__shape" x="36" y="42" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="40.84" y="47.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="37.6" y="46" font-size="3.6">A-01</text>
+    </g><g class="plot" data-id="A-02" data-type="villa-a" data-band="b3" data-status="available" tabindex="0" role="button"
+      aria-label="A-02 · V-A · 4BR · 480m² · available">
+      <rect class="plot__shape" x="62" y="42" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="66.84" y="47.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="63.6" y="46" font-size="3.6">A-02</text>
+    </g><g class="plot" data-id="A-03" data-type="villa-a" data-band="b3" data-status="reserved" tabindex="0" role="button"
+      aria-label="A-03 · V-A · 4BR · 480m² · reserved">
+      <rect class="plot__shape" x="88" y="42" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="92.84" y="47.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="89.6" y="46" font-size="3.6">A-03</text>
+    </g><g class="plot" data-id="A-04" data-type="villa-a" data-band="b3" data-status="available" tabindex="0" role="button"
+      aria-label="A-04 · V-A · 4BR · 480m² · available">
+      <rect class="plot__shape" x="36" y="70" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="40.84" y="75.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="37.6" y="74" font-size="3.6">A-04</text>
+    </g><g class="plot" data-id="A-05" data-type="villa-a" data-band="b3" data-status="reserved" tabindex="0" role="button"
+      aria-label="A-05 · V-A · 4BR · 480m² · reserved">
+      <rect class="plot__shape" x="62" y="70" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="66.84" y="75.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="63.6" y="74" font-size="3.6">A-05</text>
+    </g><g class="plot" data-id="A-06" data-type="villa-a" data-band="b3" data-status="available" tabindex="0" role="button"
+      aria-label="A-06 · V-A · 4BR · 480m² · available">
+      <rect class="plot__shape" x="88" y="70" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="92.84" y="75.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="89.6" y="74" font-size="3.6">A-06</text>
+    </g><g class="plot" data-id="A-07" data-type="villa-a" data-band="b3" data-status="sold" tabindex="0" role="button"
+      aria-label="A-07 · V-A · 4BR · 480m² · sold">
+      <rect class="plot__shape" x="36" y="98" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="40.84" y="103.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      <rect x="36" y="98" width="22" height="24" fill="url(#mp-sold)" pointer-events="none"/>
+      <text class="plot__id" x="37.6" y="102" font-size="3.6">A-07</text>
+    </g><g class="plot" data-id="A-08" data-type="villa-a" data-band="b3" data-status="available" tabindex="0" role="button"
+      aria-label="A-08 · V-A · 4BR · 480m² · available">
+      <rect class="plot__shape" x="62" y="98" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="66.84" y="103.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="63.6" y="102" font-size="3.6">A-08</text>
+    </g><g class="plot" data-id="A-09" data-type="villa-a" data-band="b3" data-status="available" tabindex="0" role="button"
+      aria-label="A-09 · V-A · 4BR · 480m² · available">
+      <rect class="plot__shape" x="88" y="98" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="92.84" y="103.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="89.6" y="102" font-size="3.6">A-09</text>
+    </g><g class="plot" data-id="B-01" data-type="villa-b" data-band="b3" data-status="reserved" tabindex="0" role="button"
+      aria-label="B-01 · V-B · 5BR · 600m² · reserved">
+      <rect class="plot__shape" x="300" y="76" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="304.84" y="81.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="301.6" y="80" font-size="3.6">B-01</text>
+    </g><g class="plot" data-id="B-02" data-type="villa-b" data-band="b3" data-status="reserved" tabindex="0" role="button"
+      aria-label="B-02 · V-B · 5BR · 600m² · reserved">
+      <rect class="plot__shape" x="326" y="76" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="330.84" y="81.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="327.6" y="80" font-size="3.6">B-02</text>
+    </g><g class="plot" data-id="B-03" data-type="villa-b" data-band="b3" data-status="reserved" tabindex="0" role="button"
+      aria-label="B-03 · V-B · 5BR · 600m² · reserved">
+      <rect class="plot__shape" x="300" y="104" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="304.84" y="109.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="301.6" y="108" font-size="3.6">B-03</text>
+    </g><g class="plot" data-id="B-04" data-type="villa-b" data-band="b3" data-status="available" tabindex="0" role="button"
+      aria-label="B-04 · V-B · 5BR · 600m² · available">
+      <rect class="plot__shape" x="326" y="104" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="330.84" y="109.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="327.6" y="108" font-size="3.6">B-04</text>
+    </g><g class="plot" data-id="B-05" data-type="villa-b" data-band="b3" data-status="sold" tabindex="0" role="button"
+      aria-label="B-05 · V-B · 5BR · 600m² · sold">
+      <rect class="plot__shape" x="300" y="132" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="304.84" y="137.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      <rect x="300" y="132" width="22" height="24" fill="url(#mp-sold)" pointer-events="none"/>
+      <text class="plot__id" x="301.6" y="136" font-size="3.6">B-05</text>
+    </g><g class="plot" data-id="B-06" data-type="villa-b" data-band="b3" data-status="available" tabindex="0" role="button"
+      aria-label="B-06 · V-B · 5BR · 600m² · available">
+      <rect class="plot__shape" x="326" y="132" width="22" height="24" fill="#1B3A32" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="330.84" y="137.76" width="12.32" height="12" fill="#1B3A32" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="327.6" y="136" font-size="3.6">B-06</text>
+    </g><g class="plot" data-id="C-01" data-type="townhouse-c" data-band="b1" data-status="available" tabindex="0" role="button"
+      aria-label="C-01 · T-C · 3BR · 260m² · available">
+      <rect class="plot__shape" x="36" y="132" width="13" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="38.86" y="136.8" width="7.280000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="37.6" y="136" font-size="3.6">C-01</text>
+    </g><g class="plot" data-id="C-02" data-type="townhouse-c" data-band="b1" data-status="sold" tabindex="0" role="button"
+      aria-label="C-02 · T-C · 3BR · 260m² · sold">
+      <rect class="plot__shape" x="52" y="132" width="13" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="54.86" y="136.8" width="7.280000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      <rect x="52" y="132" width="13" height="20" fill="url(#mp-sold)" pointer-events="none"/>
+      <text class="plot__id" x="53.6" y="136" font-size="3.6">C-02</text>
+    </g><g class="plot" data-id="C-03" data-type="townhouse-c" data-band="b1" data-status="available" tabindex="0" role="button"
+      aria-label="C-03 · T-C · 3BR · 260m² · available">
+      <rect class="plot__shape" x="68" y="132" width="13" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="70.86" y="136.8" width="7.280000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="69.6" y="136" font-size="3.6">C-03</text>
+    </g><g class="plot" data-id="C-04" data-type="townhouse-c" data-band="b1" data-status="sold" tabindex="0" role="button"
+      aria-label="C-04 · T-C · 3BR · 260m² · sold">
+      <rect class="plot__shape" x="84" y="132" width="13" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="86.86" y="136.8" width="7.280000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      <rect x="84" y="132" width="13" height="20" fill="url(#mp-sold)" pointer-events="none"/>
+      <text class="plot__id" x="85.6" y="136" font-size="3.6">C-04</text>
+    </g><g class="plot" data-id="C-05" data-type="townhouse-c" data-band="b1" data-status="available" tabindex="0" role="button"
+      aria-label="C-05 · T-C · 3BR · 260m² · available">
+      <rect class="plot__shape" x="36" y="156" width="13" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="38.86" y="160.8" width="7.280000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="37.6" y="160" font-size="3.6">C-05</text>
+    </g><g class="plot" data-id="C-06" data-type="townhouse-c" data-band="b1" data-status="available" tabindex="0" role="button"
+      aria-label="C-06 · T-C · 3BR · 260m² · available">
+      <rect class="plot__shape" x="52" y="156" width="13" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="54.86" y="160.8" width="7.280000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="53.6" y="160" font-size="3.6">C-06</text>
+    </g><g class="plot" data-id="C-07" data-type="townhouse-c" data-band="b1" data-status="available" tabindex="0" role="button"
+      aria-label="C-07 · T-C · 3BR · 260m² · available">
+      <rect class="plot__shape" x="68" y="156" width="13" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="70.86" y="160.8" width="7.280000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="69.6" y="160" font-size="3.6">C-07</text>
+    </g><g class="plot" data-id="C-08" data-type="townhouse-c" data-band="b1" data-status="available" tabindex="0" role="button"
+      aria-label="C-08 · T-C · 3BR · 260m² · available">
+      <rect class="plot__shape" x="84" y="156" width="13" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="86.86" y="160.8" width="7.280000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="85.6" y="160" font-size="3.6">C-08</text>
+    </g><g class="plot" data-id="D-01" data-type="townhouse-d" data-band="b2" data-status="sold" tabindex="0" role="button"
+      aria-label="D-01 · T-D · 4BR · 300m² · sold">
+      <rect class="plot__shape" x="196" y="196" width="13" height="16" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="198.86" y="199.84" width="7.280000000000001" height="8" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      <rect x="196" y="196" width="13" height="16" fill="url(#mp-sold)" pointer-events="none"/>
+      <text class="plot__id" x="197.6" y="200" font-size="3.6">D-01</text>
+    </g><g class="plot" data-id="D-02" data-type="townhouse-d" data-band="b2" data-status="available" tabindex="0" role="button"
+      aria-label="D-02 · T-D · 4BR · 300m² · available">
+      <rect class="plot__shape" x="212" y="196" width="13" height="16" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="214.86" y="199.84" width="7.280000000000001" height="8" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="213.6" y="200" font-size="3.6">D-02</text>
+    </g><g class="plot" data-id="D-03" data-type="townhouse-d" data-band="b2" data-status="available" tabindex="0" role="button"
+      aria-label="D-03 · T-D · 4BR · 300m² · available">
+      <rect class="plot__shape" x="228" y="196" width="13" height="16" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="230.86" y="199.84" width="7.280000000000001" height="8" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="229.6" y="200" font-size="3.6">D-03</text>
+    </g><g class="plot" data-id="D-04" data-type="townhouse-d" data-band="b2" data-status="available" tabindex="0" role="button"
+      aria-label="D-04 · T-D · 4BR · 300m² · available">
+      <rect class="plot__shape" x="244" y="196" width="13" height="16" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="246.86" y="199.84" width="7.280000000000001" height="8" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="245.6" y="200" font-size="3.6">D-04</text>
+    </g><g class="plot" data-id="D-05" data-type="townhouse-d" data-band="b2" data-status="available" tabindex="0" role="button"
+      aria-label="D-05 · T-D · 4BR · 300m² · available">
+      <rect class="plot__shape" x="260" y="196" width="13" height="16" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="262.86" y="199.84" width="7.280000000000001" height="8" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="261.6" y="200" font-size="3.6">D-05</text>
+    </g><g class="plot" data-id="D-06" data-type="townhouse-d" data-band="b2" data-status="available" tabindex="0" role="button"
+      aria-label="D-06 · T-D · 4BR · 300m² · available">
+      <rect class="plot__shape" x="196" y="216" width="13" height="16" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="198.86" y="219.84" width="7.280000000000001" height="8" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="197.6" y="220" font-size="3.6">D-06</text>
+    </g><g class="plot" data-id="D-07" data-type="townhouse-d" data-band="b2" data-status="available" tabindex="0" role="button"
+      aria-label="D-07 · T-D · 4BR · 300m² · available">
+      <rect class="plot__shape" x="212" y="216" width="13" height="16" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="214.86" y="219.84" width="7.280000000000001" height="8" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="213.6" y="220" font-size="3.6">D-07</text>
+    </g><g class="plot" data-id="D-08" data-type="townhouse-d" data-band="b2" data-status="available" tabindex="0" role="button"
+      aria-label="D-08 · T-D · 4BR · 300m² · available">
+      <rect class="plot__shape" x="228" y="216" width="13" height="16" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="230.86" y="219.84" width="7.280000000000001" height="8" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="229.6" y="220" font-size="3.6">D-08</text>
+    </g><g class="plot" data-id="D-09" data-type="townhouse-d" data-band="b2" data-status="reserved" tabindex="0" role="button"
+      aria-label="D-09 · T-D · 4BR · 300m² · reserved">
+      <rect class="plot__shape" x="244" y="216" width="13" height="16" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="246.86" y="219.84" width="7.280000000000001" height="8" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="245.6" y="220" font-size="3.6">D-09</text>
+    </g><g class="plot" data-id="D-10" data-type="townhouse-d" data-band="b2" data-status="sold" tabindex="0" role="button"
+      aria-label="D-10 · T-D · 4BR · 300m² · sold">
+      <rect class="plot__shape" x="260" y="216" width="13" height="16" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="262.86" y="219.84" width="7.280000000000001" height="8" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      <rect x="260" y="216" width="13" height="16" fill="url(#mp-sold)" pointer-events="none"/>
+      <text class="plot__id" x="261.6" y="220" font-size="3.6">D-10</text>
+    </g><g class="plot" data-id="E-01" data-type="townhouse-e" data-band="b1" data-status="available" tabindex="0" role="button"
+      aria-label="E-01 · T-E · 3BR · 275m² · available">
+      <rect class="plot__shape" x="100" y="42" width="14" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="103.08" y="46.8" width="7.840000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="101.6" y="46" font-size="3.6">E-01</text>
+    </g><g class="plot" data-id="E-02" data-type="townhouse-e" data-band="b1" data-status="available" tabindex="0" role="button"
+      aria-label="E-02 · T-E · 3BR · 275m² · available">
+      <rect class="plot__shape" x="117" y="42" width="14" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="120.08" y="46.8" width="7.840000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="118.6" y="46" font-size="3.6">E-02</text>
+    </g><g class="plot" data-id="E-03" data-type="townhouse-e" data-band="b1" data-status="sold" tabindex="0" role="button"
+      aria-label="E-03 · T-E · 3BR · 275m² · sold">
+      <rect class="plot__shape" x="134" y="42" width="14" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="137.08" y="46.8" width="7.840000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      <rect x="134" y="42" width="14" height="20" fill="url(#mp-sold)" pointer-events="none"/>
+      <text class="plot__id" x="135.6" y="46" font-size="3.6">E-03</text>
+    </g><g class="plot" data-id="E-04" data-type="townhouse-e" data-band="b1" data-status="available" tabindex="0" role="button"
+      aria-label="E-04 · T-E · 3BR · 275m² · available">
+      <rect class="plot__shape" x="100" y="66" width="14" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="103.08" y="70.8" width="7.840000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="101.6" y="70" font-size="3.6">E-04</text>
+    </g><g class="plot" data-id="E-05" data-type="townhouse-e" data-band="b1" data-status="available" tabindex="0" role="button"
+      aria-label="E-05 · T-E · 3BR · 275m² · available">
+      <rect class="plot__shape" x="117" y="66" width="14" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="120.08" y="70.8" width="7.840000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="118.6" y="70" font-size="3.6">E-05</text>
+    </g><g class="plot" data-id="E-06" data-type="townhouse-e" data-band="b1" data-status="available" tabindex="0" role="button"
+      aria-label="E-06 · T-E · 3BR · 275m² · available">
+      <rect class="plot__shape" x="134" y="66" width="14" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="137.08" y="70.8" width="7.840000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="135.6" y="70" font-size="3.6">E-06</text>
+    </g><g class="plot" data-id="E-07" data-type="townhouse-e" data-band="b1" data-status="sold" tabindex="0" role="button"
+      aria-label="E-07 · T-E · 3BR · 275m² · sold">
+      <rect class="plot__shape" x="100" y="90" width="14" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="103.08" y="94.8" width="7.840000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      <rect x="100" y="90" width="14" height="20" fill="url(#mp-sold)" pointer-events="none"/>
+      <text class="plot__id" x="101.6" y="94" font-size="3.6">E-07</text>
+    </g><g class="plot" data-id="E-08" data-type="townhouse-e" data-band="b1" data-status="available" tabindex="0" role="button"
+      aria-label="E-08 · T-E · 3BR · 275m² · available">
+      <rect class="plot__shape" x="117" y="90" width="14" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="120.08" y="94.8" width="7.840000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="118.6" y="94" font-size="3.6">E-08</text>
+    </g><g class="plot" data-id="E-09" data-type="townhouse-e" data-band="b1" data-status="reserved" tabindex="0" role="button"
+      aria-label="E-09 · T-E · 3BR · 275m² · reserved">
+      <rect class="plot__shape" x="134" y="90" width="14" height="20" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="137.08" y="94.8" width="7.840000000000001" height="10" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="135.6" y="94" font-size="3.6">E-09</text>
+    </g><g class="plot" data-id="F-01" data-type="townhouse-c" data-band="b1" data-status="available" tabindex="0" role="button"
+      aria-label="F-01 · T-C · 3BR · 260m² · available">
+      <rect class="plot__shape" x="100" y="196" width="13" height="14" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="102.86" y="199.36" width="7.280000000000001" height="7" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="101.6" y="200" font-size="3.6">F-01</text>
+    </g><g class="plot" data-id="F-02" data-type="townhouse-c" data-band="b1" data-status="available" tabindex="0" role="button"
+      aria-label="F-02 · T-C · 3BR · 260m² · available">
+      <rect class="plot__shape" x="116" y="196" width="13" height="14" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="118.86" y="199.36" width="7.280000000000001" height="7" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="117.6" y="200" font-size="3.6">F-02</text>
+    </g><g class="plot" data-id="F-03" data-type="townhouse-c" data-band="b1" data-status="sold" tabindex="0" role="button"
+      aria-label="F-03 · T-C · 3BR · 260m² · sold">
+      <rect class="plot__shape" x="100" y="214" width="13" height="14" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="102.86" y="217.36" width="7.280000000000001" height="7" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      <rect x="100" y="214" width="13" height="14" fill="url(#mp-sold)" pointer-events="none"/>
+      <text class="plot__id" x="101.6" y="218" font-size="3.6">F-03</text>
+    </g><g class="plot" data-id="F-04" data-type="townhouse-c" data-band="b1" data-status="reserved" tabindex="0" role="button"
+      aria-label="F-04 · T-C · 3BR · 260m² · reserved">
+      <rect class="plot__shape" x="116" y="214" width="13" height="14" fill="#A8813F" fill-opacity=".16" stroke="#14181A" stroke-opacity=".42" stroke-width=".6"/>
+      <rect class="plot__bld" x="118.86" y="217.36" width="7.280000000000001" height="7" fill="#A8813F" fill-opacity=".26" stroke="#14181A" stroke-opacity=".28" stroke-width=".4"/>
+      
+      <text class="plot__id" x="117.6" y="218" font-size="3.6">F-04</text>
+    </g><g>
+    <rect x="174" y="244" width="20" height="8" fill="#EDE8DF"/>
+    <line x1="174" y1="248" x2="194" y2="248" stroke="#14181A" stroke-width="1.2"/>
+    <path d="M 184 262 L 184 250" stroke="#7A5722" stroke-width="1.2" marker-end="none"/>
+    <text x="184" y="270" text-anchor="middle" class="mp-label-gate"><tspan class="ar">المدخل</tspan><tspan class="en">GATE</tspan></text>
+  </g><g transform="translate(364, 8)">
+    <path d="M0 -14 L5 4 L0 0 L-5 4 Z" fill="#14181A"/>
+    <text x="0" y="14" text-anchor="middle" font-size="4" font-family="IBM Plex Mono, monospace" fill="#14181A">N</text>
+  </g><g transform="translate(14, 254)">
+    <line x1="0" y1="0" x2="40" y2="0" stroke="#14181A" stroke-width="1"/>
+    <line x1="0" y1="-2.5" x2="0" y2="2.5" stroke="#14181A" stroke-width="1"/>
+    <line x1="20" y1="-2" x2="20" y2="2" stroke="#14181A" stroke-width="1"/>
+    <line x1="40" y1="-2.5" x2="40" y2="2.5" stroke="#14181A" stroke-width="1"/>
+    <text x="0" y="8" font-size="3.6" font-family="IBM Plex Mono, monospace" fill="#14181A">0</text>
+    <text x="40" y="8" text-anchor="end" font-size="3.6" font-family="IBM Plex Mono, monospace" fill="#14181A">40 m</text>
+  </g></svg></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap stack">
+    <div class="row" style="justify-content:space-between;align-items:end">
+      <div class="stack-sm">
+        <div class="eyebrow"><span class="ar">الوحدات</span><span class="en">Residences</span></div>
+        <h2><span class="ar">خمسة أنواع، من 1٫95 إلى 4٫6 مليون.</span><span class="en">Five types, 1.95 to 4.6 million.</span></h2>
+      </div>
+      <a class="linkarrow" href="residences.html"><span class="ar">قارن الأنواع</span><span class="en">Compare all types</span></a>
+    </div>
+    <div class="grid g3">
+      <a class="card reveal d1" href="unit-villa-a.html">
+    <div class="card__art"><svg viewBox="0 0 236 274" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Villa A" class="plan-svg"><defs>
+    <pattern id="pgrid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#14181A" stroke-opacity=".07" stroke-width=".6"/>
+    </pattern>
+  </defs><rect width="236" height="274" fill="#EDE8DF"/><rect x="62" y="62" width="112" height="120" fill="url(#pgrid)"/><rect x="62" y="62" width="41.6" height="43.2" fill="#F2EDE3"/><rect x="103.6" y="62" width="17.6" height="19.2" fill="#EDE8DF"/><rect x="103.6" y="81.2" width="17.6" height="24.000000000000004" fill="#E9E3D7"/><rect x="121.2" y="62" width="27.200000000000003" height="43.2" fill="#F2EDE3"/><rect x="148.4" y="62" width="25.599999999999994" height="43.2" fill="#DCD3C3"/><rect x="62" y="105.2" width="35.2" height="41.599999999999994" fill="#E9E3D7"/><rect x="97.2" y="105.2" width="36.8" height="41.599999999999994" fill="#F2EDE3"/><rect x="134" y="105.2" width="40" height="41.599999999999994" fill="#EDE8DF"/><rect x="62" y="146.8" width="48" height="35.2" fill="#E9E3D7"/><rect x="110" y="146.8" width="19.200000000000003" height="35.2" fill="#F2EDE3"/><rect x="129.2" y="146.8" width="16" height="19.200000000000003" fill="#EDE8DF"/><rect x="129.2" y="166" width="16" height="16" fill="#E9E3D7"/><rect x="145.2" y="146.8" width="28.799999999999997" height="17.60000000000001" fill="#F2EDE3"/><rect x="145.2" y="164.4" width="28.799999999999997" height="17.599999999999994" fill="#EDE8DF"/><rect x="62" y="62" width="41.6" height="43.2" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="103.6" y="62" width="17.6" height="19.2" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="103.6" y="81.2" width="17.6" height="24.000000000000004" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="121.2" y="62" width="27.200000000000003" height="43.2" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="148.4" y="62" width="25.599999999999994" height="43.2" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="62" y="105.2" width="35.2" height="41.599999999999994" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="97.2" y="105.2" width="36.8" height="41.599999999999994" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="134" y="105.2" width="40" height="41.599999999999994" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="62" y="146.8" width="48" height="35.2" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="110" y="146.8" width="19.200000000000003" height="35.2" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="129.2" y="146.8" width="16" height="19.200000000000003" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="129.2" y="166" width="16" height="16" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="145.2" y="146.8" width="28.799999999999997" height="17.60000000000001" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="145.2" y="164.4" width="28.799999999999997" height="17.599999999999994" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="62" y="62" width="112" height="120" fill="none" stroke="#14181A" stroke-width="5"/><rect x="62" y="62" width="112" height="120" fill="none" stroke="#EDE8DF" stroke-width="1.4"/><line x1="82.8" y1="105.2" x2="90.39999999999999" y2="105.2" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 82.8 105.2 A 7.6 7.6 0 0 1 90.39999999999999 97.60000000000001" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="111.6" y1="81.2" x2="119.19999999999999" y2="81.2" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 111.6 81.2 A 7.6 7.6 0 0 1 119.19999999999999 73.60000000000001" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="111.6" y1="105.2" x2="119.19999999999999" y2="105.2" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 111.6 105.2 A 7.6 7.6 0 0 1 119.19999999999999 97.60000000000001" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="134.8" y1="105.2" x2="142.4" y2="105.2" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 134.8 105.2 A 7.6 7.6 0 0 1 142.4 97.60000000000001" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="148.4" y1="83.6" x2="148.4" y2="91.19999999999999" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 148.4 83.6 A 7.6 7.6 0 0 1 156 91.19999999999999" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="97.2" y1="126" x2="97.2" y2="133.6" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 97.2 126 A 7.6 7.6 0 0 0 89.60000000000001 133.6" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="115.6" y1="105.2" x2="123.19999999999999" y2="105.2" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 115.6 105.2 A 7.6 7.6 0 0 0 123.19999999999999 112.8" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="134" y1="126" x2="134" y2="133.6" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 134 126 A 7.6 7.6 0 0 1 141.6 133.6" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="86" y1="146.8" x2="93.6" y2="146.8" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 86 146.8 A 7.6 7.6 0 0 0 93.6 154.4" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="119.6" y1="146.8" x2="127.19999999999999" y2="146.8" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 119.6 146.8 A 7.6 7.6 0 0 0 127.19999999999999 154.4" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="135.6" y1="146.8" x2="143.2" y2="146.8" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 135.6 146.8 A 7.6 7.6 0 0 0 143.2 154.4" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="135.6" y1="166" x2="143.2" y2="166" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 135.6 166 A 7.6 7.6 0 0 0 143.2 173.6" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="145.2" y1="154.8" x2="145.2" y2="162.4" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 145.2 154.8 A 7.6 7.6 0 0 1 152.79999999999998 162.4" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="159.6" y1="164.4" x2="167.2" y2="164.4" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 159.6 164.4 A 7.6 7.6 0 0 0 167.2 172" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="75.6" y1="62" x2="90" y2="62" stroke="#EDE8DF" stroke-width="5.2"/><line x1="75.6" y1="62" x2="90" y2="62" stroke="#14181A" stroke-width="1.6"/><line x1="62" y1="76.39999999999999" x2="62" y2="90.8" stroke="#EDE8DF" stroke-width="5.2"/><line x1="62" y1="76.39999999999999" x2="62" y2="90.8" stroke="#14181A" stroke-width="1.6"/><line x1="105.2" y1="62" x2="119.60000000000001" y2="62" stroke="#EDE8DF" stroke-width="5.2"/><line x1="105.2" y1="62" x2="119.60000000000001" y2="62" stroke="#14181A" stroke-width="1.6"/><line x1="127.60000000000001" y1="62" x2="142" y2="62" stroke="#EDE8DF" stroke-width="5.2"/><line x1="127.60000000000001" y1="62" x2="142" y2="62" stroke="#14181A" stroke-width="1.6"/><line x1="154" y1="62" x2="168.39999999999998" y2="62" stroke="#EDE8DF" stroke-width="5.2"/><line x1="154" y1="62" x2="168.39999999999998" y2="62" stroke="#14181A" stroke-width="1.6"/><line x1="174" y1="76.39999999999999" x2="174" y2="90.8" stroke="#EDE8DF" stroke-width="5.2"/><line x1="174" y1="76.39999999999999" x2="174" y2="90.8" stroke="#14181A" stroke-width="1.6"/><line x1="62" y1="118.8" x2="62" y2="133.2" stroke="#EDE8DF" stroke-width="5.2"/><line x1="62" y1="118.8" x2="62" y2="133.2" stroke="#14181A" stroke-width="1.6"/><line x1="174" y1="118.8" x2="174" y2="133.2" stroke="#EDE8DF" stroke-width="5.2"/><line x1="174" y1="118.8" x2="174" y2="133.2" stroke="#14181A" stroke-width="1.6"/><line x1="78.8" y1="182" x2="93.2" y2="182" stroke="#EDE8DF" stroke-width="5.2"/><line x1="78.8" y1="182" x2="93.2" y2="182" stroke="#14181A" stroke-width="1.6"/><line x1="62" y1="157.20000000000002" x2="62" y2="171.6" stroke="#EDE8DF" stroke-width="5.2"/><line x1="62" y1="157.20000000000002" x2="62" y2="171.6" stroke="#14181A" stroke-width="1.6"/><line x1="112.39999999999999" y1="182" x2="126.8" y2="182" stroke="#EDE8DF" stroke-width="5.2"/><line x1="112.39999999999999" y1="182" x2="126.8" y2="182" stroke="#14181A" stroke-width="1.6"/><line x1="130" y1="182" x2="144.39999999999998" y2="182" stroke="#EDE8DF" stroke-width="5.2"/><line x1="130" y1="182" x2="144.39999999999998" y2="182" stroke="#14181A" stroke-width="1.6"/><line x1="174" y1="148.4" x2="174" y2="162.79999999999998" stroke="#EDE8DF" stroke-width="5.2"/><line x1="174" y1="148.4" x2="174" y2="162.79999999999998" stroke="#14181A" stroke-width="1.6"/><line x1="152.4" y1="182" x2="166.79999999999998" y2="182" stroke="#EDE8DF" stroke-width="5.2"/><line x1="152.4" y1="182" x2="166.79999999999998" y2="182" stroke="#14181A" stroke-width="1.6"/><line x1="174" y1="166" x2="174" y2="180.39999999999998" stroke="#EDE8DF" stroke-width="5.2"/><line x1="174" y1="166" x2="174" y2="180.39999999999998" stroke="#14181A" stroke-width="1.6"/><g text-anchor="middle">
+      <text x="82.8" y="81.6" class="rp-name" style="font-size:10.5px"><tspan class="ar">مجلس</tspan><tspan class="en">Majlis</tspan></text>
+      <text x="82.8" y="93.6" class="rp-area" style="font-size:8.5px">28.1 m²</text>
+    </g><g text-anchor="middle">
+      <text x="112.4" y="69.6" class="rp-name" style="font-size:8.5px"><tspan class="ar">دورة ضيوف</tspan><tspan class="en">Guest WC</tspan></text>
+      <text x="112.4" y="81.6" class="rp-area" style="font-size:8.5px">5.3 m²</text>
+    </g><g text-anchor="middle">
+      <text x="112.4" y="91.2" class="rp-name" style="font-size:8.5px"><tspan class="ar">خزانة</tspan><tspan class="en">Closet</tspan></text>
+      <text x="112.4" y="103.2" class="rp-area" style="font-size:8.5px">6.6 m²</text>
+    </g><g text-anchor="middle">
+      <text x="134.8" y="81.6" class="rp-name" style="font-size:10.5px"><tspan class="ar">مدخل</tspan><tspan class="en">Entry</tspan></text>
+      <text x="134.8" y="93.6" class="rp-area" style="font-size:8.5px">18.4 m²</text>
+    </g><g text-anchor="middle">
+      <text x="161.2" y="81.6" class="rp-name" style="font-size:10.5px"><tspan class="ar">سلم</tspan><tspan class="en">Stair</tspan></text>
+      <text x="161.2" y="93.6" class="rp-area" style="font-size:8.5px">17.3 m²</text>
+    </g><g text-anchor="middle">
+      <text x="79.6" y="124" class="rp-name" style="font-size:10.5px"><tspan class="ar">مطبخ</tspan><tspan class="en">Kitchen</tspan></text>
+      <text x="79.6" y="136" class="rp-area" style="font-size:8.5px">22.9 m²</text>
+    </g><g text-anchor="middle">
+      <text x="115.6" y="124" class="rp-name" style="font-size:10.5px"><tspan class="ar">طعام</tspan><tspan class="en">Dining</tspan></text>
+      <text x="115.6" y="136" class="rp-area" style="font-size:8.5px">23.9 m²</text>
+    </g><g text-anchor="middle">
+      <text x="154" y="124" class="rp-name" style="font-size:10.5px"><tspan class="ar">معيشة</tspan><tspan class="en">Living</tspan></text>
+      <text x="154" y="136" class="rp-area" style="font-size:8.5px">26.0 m²</text>
+    </g><g text-anchor="middle">
+      <text x="86" y="162.4" class="rp-name" style="font-size:10.5px"><tspan class="ar">معيشة عائلية</tspan><tspan class="en">Family living</tspan></text>
+      <text x="86" y="174.4" class="rp-area" style="font-size:8.5px">26.4 m²</text>
+    </g><g text-anchor="middle">
+      <text x="119.6" y="162.4" class="rp-name" style="font-size:8.5px"><tspan class="ar">غرفة عاملة</tspan><tspan class="en">Maid</tspan></text>
+      <text x="119.6" y="174.4" class="rp-area" style="font-size:8.5px">10.6 m²</text>
+    </g><g text-anchor="middle">
+      <text x="137.2" y="154.4" class="rp-name" style="font-size:8.5px"><tspan class="ar">حمام</tspan><tspan class="en">Bath</tspan></text>
+      <text x="137.2" y="166.4" class="rp-area" style="font-size:8.5px">4.8 m²</text>
+    </g><g text-anchor="middle">
+      <text x="137.2" y="172" class="rp-name" style="font-size:8.5px"><tspan class="ar">مخزن</tspan><tspan class="en">Store</tspan></text>
+      <text x="137.2" y="184" class="rp-area" style="font-size:8.5px">4.0 m²</text>
+    </g><g text-anchor="middle">
+      <text x="159.6" y="153.6" class="rp-name" style="font-size:8.5px"><tspan class="ar">غسيل</tspan><tspan class="en">Laundry</tspan></text>
+      <text x="159.6" y="165.6" class="rp-area" style="font-size:8.5px">7.9 m²</text>
+    </g><g text-anchor="middle">
+      <text x="159.6" y="171.2" class="rp-name" style="font-size:8.5px"><tspan class="ar">خدمة</tspan><tspan class="en">Service</tspan></text>
+      <text x="159.6" y="183.2" class="rp-area" style="font-size:8.5px">7.9 m²</text>
+    </g><g stroke="#14181A" stroke-width=".9" fill="none">
+    <line x1="62" y1="40" x2="174" y2="40"/>
+    <line x1="62" y1="35" x2="62" y2="45"/>
+    <line x1="174" y1="35" x2="174" y2="45"/>
+    <line x1="40" y1="62" x2="40" y2="182"/>
+    <line x1="35" y1="62" x2="45" y2="62"/>
+    <line x1="35" y1="182" x2="45" y2="182"/>
+  </g><text x="118" y="34" text-anchor="middle" class="rp-dim" style="direction:ltr">14.00 m</text><text x="34" y="122" text-anchor="middle" class="rp-dim" transform="rotate(-90 34 122)" style="direction:ltr">15.00 m</text><line x1="62" y1="190" x2="174" y2="190" stroke="#14181A" stroke-width=".5" stroke-opacity=".5"/><g transform="translate(206, 24)">
+    <path d="M0 -11 L4 3 L0 0 L-4 3 Z" fill="#14181A"/>
+    <text x="0" y="12" text-anchor="middle" font-size="8" font-family="IBM Plex Mono, monospace" fill="#14181A">N</text>
+  </g><text x="62" y="264" class="rp-meta"> · 14.0 × 15.0 m · 210.0 m²</text></svg></div>
+    <div class="card__body">
+      <div class="row" style="justify-content:space-between">
+        <span class="eyebrow" style="margin:0">V-A</span>
+        <span class="tag"><span class="ar">من</span><span class="en">from</span> 3.35M</span>
+      </div>
+      <h3><span class="ar">فيلا أ</span><span class="en">Villa A</span></h3>
+      <p class="small" style="margin:0"><span class="ar">فيلا مستقلة على قطعة 480 م²، بتخطيط أفقي يفتح المعيشة على فناء خلفي وصحن ماء ضحل.</span><span class="en">A detached villa on a 480 m² plot, with a lateral plan that opens the living rooms onto a rear court and shallow water basin.</span></p>
+      <div class="badge-line" style="margin-top:auto;padding-top:10px">
+        <span>4 <span class="ar">غرف</span><span class="en">bed</span></span><span>480 m² <span class="ar">أرض</span><span class="en">plot</span></span><span>385 m² <span class="ar">بناء</span><span class="en">BUA</span></span>
+      </div>
+    </div>
+  </a><a class="card reveal d2" href="unit-villa-b.html">
+    <div class="card__art"><svg viewBox="0 0 248 286" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Villa B" class="plan-svg"><defs>
+    <pattern id="pgrid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#14181A" stroke-opacity=".07" stroke-width=".6"/>
+    </pattern>
+  </defs><rect width="248" height="286" fill="#EDE8DF"/><rect x="62" y="62" width="124" height="132" fill="url(#pgrid)"/><rect x="62" y="62" width="51.2" height="48" fill="#F2EDE3"/><rect x="113.2" y="62" width="19.200000000000003" height="48" fill="#EDE8DF"/><rect x="132.4" y="62" width="28.799999999999997" height="48" fill="#E9E3D7"/><rect x="161.2" y="62" width="24.799999999999997" height="48" fill="#DCD3C3"/><rect x="62" y="110" width="41.6" height="44.8" fill="#EDE8DF"/><rect x="103.6" y="110" width="35.199999999999996" height="44.8" fill="#E9E3D7"/><rect x="138.8" y="110" width="47.2" height="44.8" fill="#F2EDE3"/><rect x="62" y="154.8" width="56" height="39.2" fill="#EDE8DF"/><rect x="118" y="154.8" width="20.799999999999997" height="39.2" fill="#E9E3D7"/><rect x="138.8" y="154.8" width="22.400000000000006" height="20.799999999999997" fill="#F2EDE3"/><rect x="138.8" y="175.6" width="22.400000000000006" height="18.400000000000006" fill="#EDE8DF"/><rect x="161.2" y="154.8" width="24.799999999999997" height="19.200000000000003" fill="#E9E3D7"/><rect x="161.2" y="174" width="24.799999999999997" height="20" fill="#F2EDE3"/><rect x="62" y="62" width="51.2" height="48" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="113.2" y="62" width="19.200000000000003" height="48" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="132.4" y="62" width="28.799999999999997" height="48" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="161.2" y="62" width="24.799999999999997" height="48" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="62" y="110" width="41.6" height="44.8" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="103.6" y="110" width="35.199999999999996" height="44.8" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="138.8" y="110" width="47.2" height="44.8" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="62" y="154.8" width="56" height="39.2" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="118" y="154.8" width="20.799999999999997" height="39.2" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="138.8" y="154.8" width="22.400000000000006" height="20.799999999999997" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="138.8" y="175.6" width="22.400000000000006" height="18.400000000000006" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="161.2" y="154.8" width="24.799999999999997" height="19.200000000000003" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="161.2" y="174" width="24.799999999999997" height="20" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="62" y="62" width="124" height="132" fill="none" stroke="#14181A" stroke-width="5"/><rect x="62" y="62" width="124" height="132" fill="none" stroke="#EDE8DF" stroke-width="1.4"/><line x1="87.6" y1="110" x2="95.19999999999999" y2="110" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 87.6 110 A 7.6 7.6 0 0 1 95.19999999999999 102.4" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="122.80000000000001" y1="110" x2="130.4" y2="110" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 122.80000000000001 110 A 7.6 7.6 0 0 1 130.4 102.4" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="146.8" y1="110" x2="154.4" y2="110" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 146.8 110 A 7.6 7.6 0 0 1 154.4 102.4" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="161.2" y1="86" x2="161.2" y2="93.6" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 161.2 86 A 7.6 7.6 0 0 1 168.79999999999998 93.6" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="103.6" y1="132.4" x2="103.6" y2="140" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 103.6 132.4 A 7.6 7.6 0 0 0 96 140" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="121.19999999999999" y1="110" x2="128.79999999999998" y2="110" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 121.19999999999999 110 A 7.6 7.6 0 0 0 128.79999999999998 117.6" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="138.8" y1="132.4" x2="138.8" y2="140" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 138.8 132.4 A 7.6 7.6 0 0 1 146.4 140" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="90" y1="154.8" x2="97.6" y2="154.8" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 90 154.8 A 7.6 7.6 0 0 0 97.6 162.4" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="128.4" y1="154.8" x2="136" y2="154.8" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 128.4 154.8 A 7.6 7.6 0 0 0 136 162.4" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="150" y1="154.8" x2="157.6" y2="154.8" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 150 154.8 A 7.6 7.6 0 0 0 157.6 162.4" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="150" y1="175.6" x2="157.6" y2="175.6" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 150 175.6 A 7.6 7.6 0 0 0 157.6 183.2" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="161.2" y1="164.4" x2="161.2" y2="172" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 161.2 164.4 A 7.6 7.6 0 0 1 168.79999999999998 172" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="173.6" y1="174" x2="181.2" y2="174" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 173.6 174 A 7.6 7.6 0 0 0 181.2 181.6" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="80.39999999999999" y1="62" x2="94.8" y2="62" stroke="#EDE8DF" stroke-width="5.2"/><line x1="80.39999999999999" y1="62" x2="94.8" y2="62" stroke="#14181A" stroke-width="1.6"/><line x1="62" y1="78.8" x2="62" y2="93.2" stroke="#EDE8DF" stroke-width="5.2"/><line x1="62" y1="78.8" x2="62" y2="93.2" stroke="#14181A" stroke-width="1.6"/><line x1="115.60000000000001" y1="62" x2="130" y2="62" stroke="#EDE8DF" stroke-width="5.2"/><line x1="115.60000000000001" y1="62" x2="130" y2="62" stroke="#14181A" stroke-width="1.6"/><line x1="139.60000000000002" y1="62" x2="154" y2="62" stroke="#EDE8DF" stroke-width="5.2"/><line x1="139.60000000000002" y1="62" x2="154" y2="62" stroke="#14181A" stroke-width="1.6"/><line x1="166.4" y1="62" x2="180.79999999999998" y2="62" stroke="#EDE8DF" stroke-width="5.2"/><line x1="166.4" y1="62" x2="180.79999999999998" y2="62" stroke="#14181A" stroke-width="1.6"/><line x1="186" y1="78.8" x2="186" y2="93.2" stroke="#EDE8DF" stroke-width="5.2"/><line x1="186" y1="78.8" x2="186" y2="93.2" stroke="#14181A" stroke-width="1.6"/><line x1="62" y1="125.2" x2="62" y2="139.6" stroke="#EDE8DF" stroke-width="5.2"/><line x1="62" y1="125.2" x2="62" y2="139.6" stroke="#14181A" stroke-width="1.6"/><line x1="186" y1="125.2" x2="186" y2="139.6" stroke="#EDE8DF" stroke-width="5.2"/><line x1="186" y1="125.2" x2="186" y2="139.6" stroke="#14181A" stroke-width="1.6"/><line x1="82.8" y1="194" x2="97.2" y2="194" stroke="#EDE8DF" stroke-width="5.2"/><line x1="82.8" y1="194" x2="97.2" y2="194" stroke="#14181A" stroke-width="1.6"/><line x1="62" y1="167.20000000000002" x2="62" y2="181.6" stroke="#EDE8DF" stroke-width="5.2"/><line x1="62" y1="167.20000000000002" x2="62" y2="181.6" stroke="#14181A" stroke-width="1.6"/><line x1="121.2" y1="194" x2="135.6" y2="194" stroke="#EDE8DF" stroke-width="5.2"/><line x1="121.2" y1="194" x2="135.6" y2="194" stroke="#14181A" stroke-width="1.6"/><line x1="142.8" y1="194" x2="157.2" y2="194" stroke="#EDE8DF" stroke-width="5.2"/><line x1="142.8" y1="194" x2="157.2" y2="194" stroke="#14181A" stroke-width="1.6"/><line x1="186" y1="157.20000000000002" x2="186" y2="171.6" stroke="#EDE8DF" stroke-width="5.2"/><line x1="186" y1="157.20000000000002" x2="186" y2="171.6" stroke="#14181A" stroke-width="1.6"/><line x1="166.4" y1="194" x2="180.79999999999998" y2="194" stroke="#EDE8DF" stroke-width="5.2"/><line x1="166.4" y1="194" x2="180.79999999999998" y2="194" stroke="#14181A" stroke-width="1.6"/><line x1="186" y1="176.8" x2="186" y2="191.2" stroke="#EDE8DF" stroke-width="5.2"/><line x1="186" y1="176.8" x2="186" y2="191.2" stroke="#14181A" stroke-width="1.6"/><g text-anchor="middle">
+      <text x="87.6" y="84" class="rp-name" style="font-size:10.5px"><tspan class="ar">مجلس</tspan><tspan class="en">Majlis</tspan></text>
+      <text x="87.6" y="96" class="rp-area" style="font-size:8.5px">38.4 m²</text>
+    </g><g text-anchor="middle">
+      <text x="122.80000000000001" y="84" class="rp-name" style="font-size:8.5px"><tspan class="ar">دورة ضيوف</tspan><tspan class="en">Guest WC</tspan></text>
+      <text x="122.80000000000001" y="96" class="rp-area" style="font-size:8.5px">14.4 m²</text>
+    </g><g text-anchor="middle">
+      <text x="146.8" y="84" class="rp-name" style="font-size:10.5px"><tspan class="ar">مدخل</tspan><tspan class="en">Entry</tspan></text>
+      <text x="146.8" y="96" class="rp-area" style="font-size:8.5px">21.6 m²</text>
+    </g><g text-anchor="middle">
+      <text x="173.6" y="84" class="rp-name" style="font-size:10.5px"><tspan class="ar">سلم</tspan><tspan class="en">Stair</tspan></text>
+      <text x="173.6" y="96" class="rp-area" style="font-size:8.5px">18.6 m²</text>
+    </g><g text-anchor="middle">
+      <text x="82.8" y="130.4" class="rp-name" style="font-size:10.5px"><tspan class="ar">مطبخ</tspan><tspan class="en">Kitchen</tspan></text>
+      <text x="82.8" y="142.4" class="rp-area" style="font-size:8.5px">29.1 m²</text>
+    </g><g text-anchor="middle">
+      <text x="121.2" y="130.4" class="rp-name" style="font-size:10.5px"><tspan class="ar">طعام</tspan><tspan class="en">Dining</tspan></text>
+      <text x="121.2" y="142.4" class="rp-area" style="font-size:8.5px">24.6 m²</text>
+    </g><g text-anchor="middle">
+      <text x="162.4" y="130.4" class="rp-name" style="font-size:10.5px"><tspan class="ar">معيشة</tspan><tspan class="en">Living</tspan></text>
+      <text x="162.4" y="142.4" class="rp-area" style="font-size:8.5px">33.0 m²</text>
+    </g><g text-anchor="middle">
+      <text x="90" y="172.4" class="rp-name" style="font-size:10.5px"><tspan class="ar">معيشة عائلية</tspan><tspan class="en">Family living</tspan></text>
+      <text x="90" y="184.4" class="rp-area" style="font-size:8.5px">34.3 m²</text>
+    </g><g text-anchor="middle">
+      <text x="128.4" y="172.4" class="rp-name" style="font-size:8.5px"><tspan class="ar">غرفة عاملة</tspan><tspan class="en">Maid</tspan></text>
+      <text x="128.4" y="184.4" class="rp-area" style="font-size:8.5px">12.7 m²</text>
+    </g><g text-anchor="middle">
+      <text x="150" y="163.2" class="rp-name" style="font-size:8.5px"><tspan class="ar">حمام</tspan><tspan class="en">Bath</tspan></text>
+      <text x="150" y="175.2" class="rp-area" style="font-size:8.5px">7.3 m²</text>
+    </g><g text-anchor="middle">
+      <text x="150" y="182.8" class="rp-name" style="font-size:8.5px"><tspan class="ar">مخزن</tspan><tspan class="en">Store</tspan></text>
+      <text x="150" y="194.8" class="rp-area" style="font-size:8.5px">6.4 m²</text>
+    </g><g text-anchor="middle">
+      <text x="173.6" y="162.4" class="rp-name" style="font-size:8.5px"><tspan class="ar">غسيل</tspan><tspan class="en">Laundry</tspan></text>
+      <text x="173.6" y="174.4" class="rp-area" style="font-size:8.5px">7.4 m²</text>
+    </g><g text-anchor="middle">
+      <text x="173.6" y="182" class="rp-name" style="font-size:8.5px"><tspan class="ar">خدمة</tspan><tspan class="en">Service</tspan></text>
+      <text x="173.6" y="194" class="rp-area" style="font-size:8.5px">7.8 m²</text>
+    </g><g stroke="#14181A" stroke-width=".9" fill="none">
+    <line x1="62" y1="40" x2="186" y2="40"/>
+    <line x1="62" y1="35" x2="62" y2="45"/>
+    <line x1="186" y1="35" x2="186" y2="45"/>
+    <line x1="40" y1="62" x2="40" y2="194"/>
+    <line x1="35" y1="62" x2="45" y2="62"/>
+    <line x1="35" y1="194" x2="45" y2="194"/>
+  </g><text x="124" y="34" text-anchor="middle" class="rp-dim" style="direction:ltr">15.50 m</text><text x="34" y="128" text-anchor="middle" class="rp-dim" transform="rotate(-90 34 128)" style="direction:ltr">16.50 m</text><line x1="62" y1="202" x2="186" y2="202" stroke="#14181A" stroke-width=".5" stroke-opacity=".5"/><g transform="translate(218, 24)">
+    <path d="M0 -11 L4 3 L0 0 L-4 3 Z" fill="#14181A"/>
+    <text x="0" y="12" text-anchor="middle" font-size="8" font-family="IBM Plex Mono, monospace" fill="#14181A">N</text>
+  </g><text x="62" y="276" class="rp-meta"> · 15.5 × 16.5 m · 255.7 m²</text></svg></div>
+    <div class="card__body">
+      <div class="row" style="justify-content:space-between">
+        <span class="eyebrow" style="margin:0">V-B</span>
+        <span class="tag"><span class="ar">من</span><span class="en">from</span> 4.1M</span>
+      </div>
+      <h3><span class="ar">فيلا ب</span><span class="en">Villa B</span></h3>
+      <p class="small" style="margin:0"><span class="ar">أكبر قطع الحي، بجناح رئيسي كامل في الدور الأول ومجلس مستقل بمدخل منفصل.</span><span class="en">The estate's largest plots, with a full master suite upstairs and a separately entered formal majlis.</span></p>
+      <div class="badge-line" style="margin-top:auto;padding-top:10px">
+        <span>5 <span class="ar">غرف</span><span class="en">bed</span></span><span>600 m² <span class="ar">أرض</span><span class="en">plot</span></span><span>470 m² <span class="ar">بناء</span><span class="en">BUA</span></span>
+      </div>
+    </div>
+  </a><a class="card reveal d3" href="unit-townhouse-c.html">
+    <div class="card__art"><svg viewBox="0 0 200.8 251.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Townhouse C" class="plan-svg"><defs>
+    <pattern id="pgrid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#14181A" stroke-opacity=".07" stroke-width=".6"/>
+    </pattern>
+  </defs><rect width="200.8" height="251.6" fill="#EDE8DF"/><rect x="62" y="62" width="76.8" height="97.6" fill="url(#pgrid)"/><rect x="62" y="62" width="35.2" height="33.6" fill="#F2EDE3"/><rect x="97.2" y="62" width="19.199999999999996" height="33.6" fill="#EDE8DF"/><rect x="116.4" y="62" width="22.4" height="33.6" fill="#DCD3C3"/><rect x="62" y="95.6" width="43.2" height="31.999999999999993" fill="#F2EDE3"/><rect x="105.2" y="95.6" width="33.599999999999994" height="31.999999999999993" fill="#EDE8DF"/><rect x="62" y="127.6" width="76.8" height="32" fill="#E9E3D7"/><rect x="62" y="62" width="35.2" height="33.6" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="97.2" y="62" width="19.199999999999996" height="33.6" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="116.4" y="62" width="22.4" height="33.6" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="62" y="95.6" width="43.2" height="31.999999999999993" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="105.2" y="95.6" width="33.599999999999994" height="31.999999999999993" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="62" y="127.6" width="76.8" height="32" fill="none" stroke="#14181A" stroke-width="1.1" stroke-opacity=".55"/><rect x="62" y="62" width="76.8" height="97.6" fill="none" stroke="#14181A" stroke-width="5"/><rect x="62" y="62" width="76.8" height="97.6" fill="none" stroke="#EDE8DF" stroke-width="1.4"/><line x1="79.6" y1="95.6" x2="87.19999999999999" y2="95.6" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 79.6 95.6 A 7.6 7.6 0 0 1 87.19999999999999 88" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="106.8" y1="95.6" x2="114.39999999999999" y2="95.6" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 106.8 95.6 A 7.6 7.6 0 0 1 114.39999999999999 88" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="116.4" y1="78.8" x2="116.4" y2="86.39999999999999" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 116.4 78.8 A 7.6 7.6 0 0 1 124 86.39999999999999" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="105.2" y1="111.6" x2="105.2" y2="119.19999999999999" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 105.2 111.6 A 7.6 7.6 0 0 0 97.60000000000001 119.19999999999999" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="105.2" y1="111.6" x2="105.2" y2="119.19999999999999" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 105.2 111.6 A 7.6 7.6 0 0 1 112.8 119.19999999999999" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="100.4" y1="127.6" x2="108" y2="127.6" stroke="#EDE8DF" stroke-width="3.4"/><path d="M 100.4 127.6 A 7.6 7.6 0 0 0 108 135.2" fill="none" stroke="#14181A" stroke-opacity=".38" stroke-width=".9"/><line x1="72.39999999999999" y1="62" x2="86.8" y2="62" stroke="#EDE8DF" stroke-width="5.2"/><line x1="72.39999999999999" y1="62" x2="86.8" y2="62" stroke="#14181A" stroke-width="1.6"/><line x1="62" y1="71.6" x2="62" y2="86" stroke="#EDE8DF" stroke-width="5.2"/><line x1="62" y1="71.6" x2="62" y2="86" stroke="#14181A" stroke-width="1.6"/><line x1="99.6" y1="62" x2="114" y2="62" stroke="#EDE8DF" stroke-width="5.2"/><line x1="99.6" y1="62" x2="114" y2="62" stroke="#14181A" stroke-width="1.6"/><line x1="120.39999999999999" y1="62" x2="134.79999999999998" y2="62" stroke="#EDE8DF" stroke-width="5.2"/><line x1="120.39999999999999" y1="62" x2="134.79999999999998" y2="62" stroke="#14181A" stroke-width="1.6"/><line x1="138.8" y1="71.6" x2="138.8" y2="86" stroke="#EDE8DF" stroke-width="5.2"/><line x1="138.8" y1="71.6" x2="138.8" y2="86" stroke="#14181A" stroke-width="1.6"/><line x1="62" y1="104.39999999999999" x2="62" y2="118.8" stroke="#EDE8DF" stroke-width="5.2"/><line x1="62" y1="104.39999999999999" x2="62" y2="118.8" stroke="#14181A" stroke-width="1.6"/><line x1="138.8" y1="104.39999999999999" x2="138.8" y2="118.8" stroke="#EDE8DF" stroke-width="5.2"/><line x1="138.8" y1="104.39999999999999" x2="138.8" y2="118.8" stroke="#14181A" stroke-width="1.6"/><line x1="93.2" y1="159.6" x2="107.60000000000001" y2="159.6" stroke="#EDE8DF" stroke-width="5.2"/><line x1="93.2" y1="159.6" x2="107.60000000000001" y2="159.6" stroke="#14181A" stroke-width="1.6"/><line x1="62" y1="136.4" x2="62" y2="150.79999999999998" stroke="#EDE8DF" stroke-width="5.2"/><line x1="62" y1="136.4" x2="62" y2="150.79999999999998" stroke="#14181A" stroke-width="1.6"/><line x1="138.8" y1="136.4" x2="138.8" y2="150.79999999999998" stroke="#EDE8DF" stroke-width="5.2"/><line x1="138.8" y1="136.4" x2="138.8" y2="150.79999999999998" stroke="#14181A" stroke-width="1.6"/><g text-anchor="middle">
+      <text x="79.6" y="76.8" class="rp-name" style="font-size:10.5px"><tspan class="ar">مدخل</tspan><tspan class="en">Entry</tspan></text>
+      <text x="79.6" y="88.8" class="rp-area" style="font-size:8.5px">18.5 m²</text>
+    </g><g text-anchor="middle">
+      <text x="106.8" y="76.8" class="rp-name" style="font-size:8.5px"><tspan class="ar">دورة ضيوف</tspan><tspan class="en">Guest WC</tspan></text>
+      <text x="106.8" y="88.8" class="rp-area" style="font-size:8.5px">10.1 m²</text>
+    </g><g text-anchor="middle">
+      <text x="127.6" y="76.8" class="rp-name" style="font-size:8.5px"><tspan class="ar">سلم</tspan><tspan class="en">Stair</tspan></text>
+      <text x="127.6" y="88.8" class="rp-area" style="font-size:8.5px">11.8 m²</text>
+    </g><g text-anchor="middle">
+      <text x="83.6" y="109.6" class="rp-name" style="font-size:10.5px"><tspan class="ar">مطبخ</tspan><tspan class="en">Kitchen</tspan></text>
+      <text x="83.6" y="121.6" class="rp-area" style="font-size:8.5px">21.6 m²</text>
+    </g><g text-anchor="middle">
+      <text x="122" y="109.6" class="rp-name" style="font-size:10.5px"><tspan class="ar">طعام</tspan><tspan class="en">Dining</tspan></text>
+      <text x="122" y="121.6" class="rp-area" style="font-size:8.5px">16.8 m²</text>
+    </g><g text-anchor="middle">
+      <text x="100.4" y="141.6" class="rp-name" style="font-size:10.5px"><tspan class="ar">معيشة</tspan><tspan class="en">Living</tspan></text>
+      <text x="100.4" y="153.6" class="rp-area" style="font-size:8.5px">38.4 m²</text>
+    </g><g stroke="#14181A" stroke-width=".9" fill="none">
+    <line x1="62" y1="40" x2="138.8" y2="40"/>
+    <line x1="62" y1="35" x2="62" y2="45"/>
+    <line x1="138.8" y1="35" x2="138.8" y2="45"/>
+    <line x1="40" y1="62" x2="40" y2="159.6"/>
+    <line x1="35" y1="62" x2="45" y2="62"/>
+    <line x1="35" y1="159.6" x2="45" y2="159.6"/>
+  </g><text x="100.4" y="34" text-anchor="middle" class="rp-dim" style="direction:ltr">9.60 m</text><text x="34" y="110.8" text-anchor="middle" class="rp-dim" transform="rotate(-90 34 110.8)" style="direction:ltr">12.20 m</text><line x1="62" y1="167.6" x2="138.8" y2="167.6" stroke="#14181A" stroke-width=".5" stroke-opacity=".5"/><g transform="translate(170.8, 24)">
+    <path d="M0 -11 L4 3 L0 0 L-4 3 Z" fill="#14181A"/>
+    <text x="0" y="12" text-anchor="middle" font-size="8" font-family="IBM Plex Mono, monospace" fill="#14181A">N</text>
+  </g><text x="62" y="241.6" class="rp-meta"> · 9.6 × 12.2 m · 117.1 m²</text></svg></div>
+    <div class="card__body">
+      <div class="row" style="justify-content:space-between">
+        <span class="eyebrow" style="margin:0">T-C</span>
+        <span class="tag"><span class="ar">من</span><span class="en">from</span> 1.95M</span>
+      </div>
+      <h3><span class="ar">تاون هاوس ج</span><span class="en">Townhouse C</span></h3>
+      <p class="small" style="margin:0"><span class="ar">أول دخول للحي: ثلاثة أدوار مضغوطة بذكاء على قطعة 260 م²، بسطح خاص.</span><span class="en">The entry point to the community: three tight, well-resolved floors on a 260 m² plot, with a private roof terrace.</span></p>
+      <div class="badge-line" style="margin-top:auto;padding-top:10px">
+        <span>3 <span class="ar">غرف</span><span class="en">bed</span></span><span>260 m² <span class="ar">أرض</span><span class="en">plot</span></span><span>235 m² <span class="ar">بناء</span><span class="en">BUA</span></span>
+      </div>
+    </div>
+  </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="wrap split">
+    <div class="stack reveal">
+      <div class="eyebrow"><span class="ar">الدفع</span><span class="en">Payment</span></div>
+      <h2><span class="ar">اعرف القسط قبل أن تزور.</span><span class="en">Know the instalment before you visit.</span></h2>
+      <p class="lede"><span class="ar">ثلاث خطط دفع، وحاسبة تعرض الحساب كاملاً: سعر الوحدة، الدفعة الأولى، المتبقي، عدد الأشهر، والقسط الشهري.</span><span class="en">Three payment plans, and a calculator that shows the whole sum: price, down payment, balance, months and monthly instalment.</span></p>
+      <a class="btn btn--brass" href="payment-plans.html"><span class="ar">افتح الحاسبة</span><span class="en">Open the calculator</span></a>
+    </div>
+    <div class="grid" style="gap:1px;background:rgba(237,232,223,.22)">
+      <div style="background:var(--green);padding:18px">
+        <div class="row" style="justify-content:space-between"><b style="font-weight:500"><span class="ar">خطة البناء</span><span class="en">The build plan</span></b><span class="mono" style="color:var(--brass-bright)">10%</span></div>
+        <p class="small" style="margin-top:8px"><span class="ar">10٪ عند الحجز، 50٪ على 30 شهراً أثناء البناء، 40٪ عند التسليم.</span><span class="en">10% on booking, 50% across 30 months of construction, 40% at handover.</span></p>
+      </div><div style="background:var(--green);padding:18px">
+        <div class="row" style="justify-content:space-between"><b style="font-weight:500"><span class="ar">خطة التسليم</span><span class="en">The handover plan</span></b><span class="mono" style="color:var(--brass-bright)">15%</span></div>
+        <p class="small" style="margin-top:8px"><span class="ar">15٪ عند الحجز، 65٪ على 30 شهراً، 20٪ عند التسليم.</span><span class="en">15% on booking, 65% over 30 months, 20% at handover.</span></p>
+      </div><div style="background:var(--green);padding:18px">
+        <div class="row" style="justify-content:space-between"><b style="font-weight:500"><span class="ar">خطة التمويل</span><span class="en">The finance plan</span></b><span class="mono" style="color:var(--brass-bright)">20%</span></div>
+        <p class="small" style="margin-top:8px"><span class="ar">20٪ عند الحجز، 30٪ على 24 شهراً، 50٪ عند التسليم بتمويل بنكي.</span><span class="en">20% on booking, 30% over 24 months, 50% at handover through bank finance.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap stack">
+    <div class="row" style="justify-content:space-between;align-items:end">
+      <div class="stack-sm"><div class="eyebrow"><span class="ar">المجلة</span><span class="en">Journal</span></div><h2><span class="ar">من الموقع.</span><span class="en">From the site.</span></h2></div>
+      <a class="linkarrow" href="journal.html"><span class="ar">كل المدخلات</span><span class="en">All entries</span></a>
+    </div>
+    <div class="grid g3">
+      <a class="card reveal d1" href="journal.html#stone">
+        <div class="card__body">
+          <div class="row" style="justify-content:space-between"><span class="eyebrow" style="margin:0"><span class="ar">المواد</span><span class="en">Materials</span></span><span class="small mono"><span class="ar">12 نوفمبر 2026</span><span class="en">12 November 2026</span></span></div>
+          <h3 style="margin-top:6px"><span class="ar">الحجر قبل الصورة: كيف اخترنا واجهات مدار</span><span class="en">Stone before image: how we chose MADAR's facades</span></h3>
+          <p class="small" style="margin:0"><span class="ar">قبل أن نرسم أي واجهة، ذهبنا إلى محجرين في الرياض ودرسنا كيف يتصرف الحجر الجيري بعد عشر سنوات من الشمس.</span><span class="en">Before drawing a single facade we went to two quarries outside Riyadh and looked at how limestone behaves after ten years of sun.</span></p>
+        </div></a><a class="card reveal d2" href="journal.html#shade">
+        <div class="card__body">
+          <div class="row" style="justify-content:space-between"><span class="eyebrow" style="margin:0"><span class="ar">المناخ</span><span class="en">Climate</span></span><span class="small mono"><span class="ar">2 أكتوبر 2026</span><span class="en">2 October 2026</span></span></div>
+          <h3 style="margin-top:6px"><span class="ar">دراسة الظل: 32٪ من الأرض في الظل عند الثالثة عصراً</span><span class="en">The shadow study: 32% of the ground in shade at 3pm</span></h3>
+          <p class="small" style="margin:0"><span class="ar">الرياض ليست حارة فقط، بل حارة بزاوية معينة. رتبنا الكتل بحيث يقع أطول ظل على الممرات لا على الفراغات الخلفية.</span><span class="en">Riyadh is not just hot, it is hot at a particular angle. We arranged the blocks so the longest shadow falls on the walkways, not on the back gardens.</span></p>
+        </div></a><a class="card reveal d3" href="journal.html#phase">
+        <div class="card__body">
+          <div class="row" style="justify-content:space-between"><span class="eyebrow" style="margin:0"><span class="ar">البناء</span><span class="en">Construction</span></span><span class="small mono"><span class="ar">8 سبتمبر 2026</span><span class="en">8 September 2026</span></span></div>
+          <h3 style="margin-top:6px"><span class="ar">لماذا نبدأ بالبنية التحتية قبل بيع أول فيلا</span><span class="en">Why we build the infrastructure before selling the first villa</span></h3>
+          <p class="small" style="margin:0"><span class="ar">بدأنا بالطرق والشبكات والحدائق، قبل أن يبدأ هيكل أي وحدة. هذا قرار مكلف، وقرار نتمسك به.</span><span class="en">We started with roads, networks and planting before a single structure went up. It is an expensive decision, and one we are keeping.</span></p>
+        </div></a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper2">
+  <div class="wrap split" style="align-items:center">
+    <div class="stack-sm reveal">
+      <div class="eyebrow"><span class="ar">الزيارة</span><span class="en">Visit</span></div>
+      <h2><span class="ar">مركز البيع مفتوح، والمخطط على الطاولة.</span><span class="en">The sales centre is open and the plan is on the table.</span></h2>
+      <p class="lede"><span class="ar">نستقبل بالحجز. الجولة على الموقع تستغرق 45 دقيقة، وتبدأ من الشارع المنجز لا من لوحة.</span><span class="en">Visits by appointment. The site walk takes 45 minutes and starts from the finished street, not from a board.</span></p>
+      <div class="row"><a class="btn" href="register.html"><span class="ar">سجّل اهتمامك</span><span class="en">Register interest</span></a><a class="btn btn--ghost" href="contact.html"><span class="ar">تفاصيل الوصول</span><span class="en">Getting here</span></a></div>
+    </div>
+    <div class="figure reveal d1"><svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="200" fill="#E5DED1"/><g stroke="#14181A" stroke-opacity=".1"><line x1="0" y1="0" x2="0" y2="200"/><line x1="40" y1="0" x2="40" y2="200"/><line x1="80" y1="0" x2="80" y2="200"/><line x1="120" y1="0" x2="120" y2="200"/><line x1="160" y1="0" x2="160" y2="200"/><line x1="200" y1="0" x2="200" y2="200"/><line x1="240" y1="0" x2="240" y2="200"/><line x1="280" y1="0" x2="280" y2="200"/><line x1="320" y1="0" x2="320" y2="200"/><line x1="0" y1="0" x2="320" y2="0"/><line x1="0" y1="40" x2="320" y2="40"/><line x1="0" y1="80" x2="320" y2="80"/><line x1="0" y1="120" x2="320" y2="120"/><line x1="0" y1="160" x2="320" y2="160"/><line x1="0" y1="200" x2="320" y2="200"/></g><rect x="60" y="46" width="200" height="108" fill="#EDE8DF" stroke="#14181A" stroke-width="1.4"/>
+      <rect x="60" y="46" width="200" height="20" fill="#1B3A32" fill-opacity=".18"/>
+      <rect x="118" y="66" width="84" height="88" fill="none" stroke="#A8813F" stroke-width="1.2" stroke-dasharray="5 4"/>
+      <line x1="160" y1="154" x2="160" y2="180" stroke="#14181A" stroke-width="2"/>
+      <circle cx="160" cy="110" r="6" fill="#A8813F"/></svg><figcaption><span><span class="ar">البوابة الجنوبية · مدخل واحد</span><span class="en">South gate · single entry</span></span><span class="mono">A-01</span></figcaption></div>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand__mark">MADAR</span><span class="brand__ar">مدار</span><span class="brand__dot"></span></a>
+        <p class="small" style="margin-top:14px;max-width:34ch"><span class="ar">مطوّر سكني في الرياض. نخطط ونبني مجتمعات مسوّرة صغيرة، بمواد محلية وحدائق حقيقية.</span><span class="en">A residential developer in Riyadh. We plan and build small gated communities with local materials and real gardens.</span></p>
+      </div>
+      <div>
+        <div class="foot-h"><span class="ar">الموقع</span><span class="en">Explore</span></div>
+        <ul class="foot-list">
+          <li><a href="community.html"><span class="ar">الحي والمخطط</span><span class="en">The community</span></a></li>
+          <li><a href="residences.html"><span class="ar">الوحدات</span><span class="en">Residences</span></a></li>
+          <li><a href="amenities.html"><span class="ar">المرافق</span><span class="en">Amenities</span></a></li>
+          <li><a href="location.html"><span class="ar">الموقع</span><span class="en">Location</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="foot-h"><span class="ar">البيع</span><span class="en">Sales</span></div>
+        <ul class="foot-list">
+          <li><a href="payment-plans.html"><span class="ar">خطط الدفع</span><span class="en">Payment plans</span></a></li>
+          <li><a href="register.html"><span class="ar">سجّل اهتمامك</span><span class="en">Register interest</span></a></li>
+          <li><a href="journal.html"><span class="ar">المجلة</span><span class="en">Journal</span></a></li>
+          <li><a href="contact.html"><span class="ar">تواصل</span><span class="en">Contact</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="foot-h"><span class="ar">مركز البيع</span><span class="en">Sales centre</span></div>
+        <p class="small" style="margin:0 0 8px"><span class="ar">مركز البيع، طريق أنس بن مالك، حي النرجس، الرياض 13327</span><span class="en">Sales centre, Anas Bin Malik Road, Al Narjis, Riyadh 13327</span></p>
+        <p class="small mono" style="margin:0 0 4px" dir="ltr">+966 11 488 3020</p>
+        <p class="small" style="margin:0"><a href="mailto:sales@madar.sa">sales@madar.sa</a></p>
+        <p class="small" style="margin:6px 0 0"><span class="ar">الأحد – الخميس 9ص – 6م · السبت 10ص – 4م</span><span class="en">Sun–Thu 9am–6pm · Sat 10am–4pm</span></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 <span class="ar">مدار للتطوير العقاري</span><span class="en">MADAR Real Estate Development</span></span>
+      <span><span class="ar">الأسعار والمواصفات توضيحية وقابلة للتغيير. هذا موقع تجريبي لأغراض العرض.</span><span class="en">Prices and specifications are indicative and subject to change. This is a demonstration site.</span></span>
+    </div>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+                                                                                                                                                                                                                                                                                      </html>
