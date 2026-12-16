@@ -267,6 +267,15 @@ html[lang="ar"] .ptable th{font-family:var(--f-ar); letter-spacing:.02em; font-s
 .ptable td.num{text-align:end}
 .ptable-wrap{max-height:420px; overflow:auto; border:1px solid var(--line)}
 
+/* ---------- masterplan: narrow-screen block plans ---------- */
+.mp__mobile{display:none}
+.mp-blockcard{margin:0;border:1px solid var(--line);background:var(--paper)}
+.mp-blockcard figcaption{display:flex;justify-content:space-between;gap:8px;padding:8px 10px;border-bottom:1px solid var(--line);font-size:.78rem}
+.mp-blockcard figcaption b{font-weight:500}
+.mp-blockcard figcaption span{color:var(--ink-3);font-family:var(--f-mono);font-size:.68rem}
+.mp-blockcard svg{display:block;width:100%;height:auto}
+.mp-svg .mp-block{font-size:7px;letter-spacing:.14em;fill:#7A5722;font-family:var(--f-mono)}
+
 /* ---------- floor plan ---------- */
 .plan{display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:clamp(16px,2.4vw,32px); align-items:start}
 .plan__stage{border:1px solid var(--line); background:var(--paper-2); padding:clamp(10px,2vw,26px); position:relative; overflow:hidden}
@@ -412,6 +421,14 @@ html.js .reveal.d3{transition-delay:.24s}
   .mp__canvas{min-width:720px}
   .mp__hint{display:flex; align-items:center; gap:8px; padding:8px 12px; border-top:1px solid var(--line); font-size:.76rem; color:var(--ink-3); background:var(--paper)}
   .mp__tip{display:none}
+}
+@media (max-width:700px){
+  .mp__scroll{display:none}
+  .mp__zoom{display:none}
+  .legend{display:none}
+  .mp__hint{display:none}
+  .mp__mobile{display:grid;gap:12px;padding:12px;background:var(--paper-2)}
+  .mp__stage{overflow:visible}
 }
 @media (max-width:560px){
   .head-actions .btn{display:none}
