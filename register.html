@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سجّل اهتمامك · MADAR</title>
+<meta name="description" content="سجّل اهتمامك في مدار النرجس وحدد نوع الوحدة والقطعة.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B3A32'/%3E%3Cpath d='M7 24V8l9 9 9-9v16' fill='none' stroke='%23EDE8DF' stroke-width='2.2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="سجّل اهتمامك · MADAR">
+<meta property="og:description" content="سجّل اهتمامك في مدار النرجس وحدد نوع الوحدة والقطعة.">
+<meta property="og:type" content="website">
+</head>
+<body>
+<div class="scrollprog" aria-hidden="true"><i></i></div>
+<header class="site-head">
+  <div class="site-head__in">
+    <a class="brand" href="index.html" aria-label="MADAR — مدار">
+      <span class="brand__mark">MADAR</span><span class="brand__ar">مدار</span><span class="brand__dot"></span>
+    </a>
+    <nav class="nav" aria-label="<span class="ar">التنقل</span><span class="en">Primary</span>">
+      <a href="community.html"><span class="ar">الحي</span><span class="en">Community</span></a>
+      <a href="residences.html"><span class="ar">الوحدات</span><span class="en">Residences</span></a>
+      <a href="amenities.html"><span class="ar">المرافق</span><span class="en">Amenities</span></a>
+      <a href="location.html"><span class="ar">الموقع</span><span class="en">Location</span></a>
+      <a href="payment-plans.html"><span class="ar">الدفع</span><span class="en">Payment plans</span></a>
+      <a href="journal.html"><span class="ar">المجلة</span><span class="en">Journal</span></a>
+      <a href="about.html"><span class="ar">عن مدار</span><span class="en">About</span></a>
+      <a href="contact.html"><span class="ar">تواصل</span><span class="en">Contact</span></a>
+    </nav>
+    <div class="head-actions">
+      <button class="langbtn" type="button" aria-label="Switch to English"><span class="langbtn__label">EN</span></button>
+      <a class="btn btn--sm" href="register.html"><span class="ar">سجّل اهتمامك</span><span class="en">Register</span></a>
+      <button class="menubtn" type="button" aria-expanded="false" aria-label="<span class="ar">القائمة</span><span class="en">Menu</span>"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mnav" role="dialog" aria-modal="true" aria-label="<span class="ar">القائمة</span><span class="en">Menu</span>">
+  <div class="mnav__top">
+    <a class="brand" href="index.html"><span class="brand__mark">MADAR</span><span class="brand__ar">مدار</span></a>
+    <button class="btn btn--ghost btn--sm mnav__close" type="button"><span class="ar">إغلاق</span><span class="en">Close</span></button>
+  </div>
+  <a href="community.html"><span class="ar">الحي</span><span class="en">Community</span><small>01</small></a>
+  <a href="residences.html"><span class="ar">الوحدات</span><span class="en">Residences</span><small>02</small></a>
+  <a href="amenities.html"><span class="ar">المرافق</span><span class="en">Amenities</span><small>03</small></a>
+  <a href="location.html"><span class="ar">الموقع</span><span class="en">Location</span><small>04</small></a>
+  <a href="payment-plans.html"><span class="ar">الدفع</span><span class="en">Payment plans</span><small>05</small></a>
+  <a href="journal.html"><span class="ar">المجلة</span><span class="en">Journal</span><small>06</small></a>
+  <a href="about.html"><span class="ar">عن مدار</span><span class="en">About</span><small>07</small></a>
+  <a href="contact.html"><span class="ar">تواصل</span><span class="en">Contact</span><small>08</small></a>
+  <div class="mnav__foot">
+    <a class="btn btn--block" href="register.html"><span class="ar">سجّل اهتمامك</span><span class="en">Register interest</span></a>
+    <button class="langbtn" type="button"><span class="langbtn__label">EN</span></button>
+  </div>
+</div>
+<main id="main">
+
+<section class="section">
+  <div class="wrap split">
+    <div class="stack">
+      <div class="eyebrow"><span class="ar">التسجيل</span><span class="en">Register</span></div>
+      <h1 style="font-size:clamp(1.9rem,4vw,3.2rem)"><span class="ar">سجّل اهتمامك.</span><span class="en">Register your interest.</span></h1>
+      <p class="lede"><span class="ar">نرجع إليك خلال يوم عمل واحد، بملف كامل للوحدة التي تهمك: المخطط، المواصفات، جدول الدفع، والقطع المتاحة.</span><span class="en">We come back within one working day with a complete file on the unit you are interested in: plan, specification, payment schedule and available plots.</span></p>
+      <div class="notice" id="reg-plot-note"><span class="ar">القطعة المختارة</span><span class="en">Selected plot</span>: <b class="mono" id="reg-plot">—</b></div>
+      <div class="stack-sm" style="margin-top:8px">
+        <div class="small"><span class="ar">مركز البيع</span><span class="en">Sales centre</span></div>
+        <p class="small" style="margin:0"><span class="ar">مركز البيع، طريق أنس بن مالك، حي النرجس، الرياض 13327</span><span class="en">Sales centre, Anas Bin Malik Road, Al Narjis, Riyadh 13327</span></p>
+        <p class="small mono" style="margin:0" dir="ltr">+966 11 488 3020 · sales@madar.sa</p>
+        <p class="small" style="margin:0"><span class="ar">الأحد – الخميس 9ص – 6م · السبت 10ص – 4م</span><span class="en">Sun–Thu 9am–6pm · Sat 10am–4pm</span></p>
+      </div>
+    </div>
+
+    <div class="stack">
+      <form class="form" id="reg" novalidate>
+        <div class="field full">
+          <label for="r-name"><span class="ar">الاسم الكامل</span><span class="en">Full name</span> *</label>
+          <input id="r-name" name="name" type="text" autocomplete="name" required>
+          <span class="err" data-err="name"></span>
+        </div>
+        <div class="field">
+          <label for="r-phone"><span class="ar">الجوال</span><span class="en">Mobile</span> *</label>
+          <input id="r-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xxxxxxxx" dir="ltr" required>
+          <span class="err" data-err="phone"></span>
+        </div>
+        <div class="field">
+          <label for="r-email"><span class="ar">البريد الإلكتروني</span><span class="en">Email</span></label>
+          <input id="r-email" name="email" type="email" autocomplete="email" dir="ltr">
+          <span class="err" data-err="email"></span>
+        </div>
+        <div class="field">
+          <label for="r-type"><span class="ar">نوع الوحدة</span><span class="en">Unit type</span> *</label>
+          <select id="r-type" name="type" required>
+            <option value=""><span class="ar">اختر</span><span class="en">Choose</span></option>
+            <option value="villa-a"><span class="ar">فيلا أ</span><span class="en">Villa A</span> · V-A</option><option value="villa-b"><span class="ar">فيلا ب</span><span class="en">Villa B</span> · V-B</option><option value="townhouse-c"><span class="ar">تاون هاوس ج</span><span class="en">Townhouse C</span> · T-C</option><option value="townhouse-d"><span class="ar">تاون هاوس د</span><span class="en">Townhouse D</span> · T-D</option><option value="townhouse-e"><span class="ar">تاون هاوس هـ</span><span class="en">Townhouse E</span> · T-E</option>
+          </select>
+          <span class="err" data-err="type"></span>
+        </div>
+        <div class="field">
+          <label for="r-budget"><span class="ar">النطاق السعري</span><span class="en">Budget</span></label>
+          <select id="r-budget" name="budget">
+            <option value=""><span class="ar">اختر</span><span class="en">Choose</span></option>
+            <option><span class="ar">أقل من 2 مليون</span><span class="en">Under 2M</span></option>
+            <option><span class="ar">2 – 3 مليون</span><span class="en">2 – 3M</span></option>
+            <option><span class="ar">3 – 4 مليون</span><span class="en">3 – 4M</span></option>
+            <option><span class="ar">أكثر من 4 مليون</span><span class="en">Over 4M</span></option>
+          </select>
+        </div>
+        <input type="hidden" name="plot" value="">
+        <div class="field full">
+          <label for="r-msg"><span class="ar">ملاحظة</span><span class="en">Note</span></label>
+          <textarea id="r-msg" name="message" rows="3" placeholder="<span class="ar">مثال: أبحث عن فيلا بأربع غرف وتسليم قبل 2029</span><span class="en">e.g. looking for a four-bedroom villa, handover before 2029</span>"></textarea>
+        </div>
+        <div class="field full">
+          <label class="checkline"><input type="checkbox" name="consent"> <span><span class="ar">أوافق على أن يتواصل معي فريق مدار بخصوص هذا الطلب.</span><span class="en">I agree to be contacted by the MADAR team about this request.</span></span></label>
+          <span class="err" data-err="consent"></span>
+        </div>
+        <div class="full row" style="justify-content:space-between">
+          <button class="btn" type="submit"><span class="ar">إرسال الطلب</span><span class="en">Send request</span></button>
+          <span class="small"><span class="ar">نموذج تجريبي: لا تُرسل البيانات إلى أي جهة.</span><span class="en">Demo form: nothing is sent anywhere.</span></span>
+        </div>
+      </form>
+
+      <div class="confirm" id="reg-ok" tabindex="-1" role="status" aria-live="polite">
+        <div class="eyebrow" style="margin-bottom:10px"><span class="ar">تم التسجيل</span><span class="en">Registered</span></div>
+        <h3><span class="ar">وصلنا طلبك.</span><span class="en">We have your request.</span></h3>
+        <p class="small"><span class="ar">سيتواصل معك فريق البيع خلال يوم عمل واحد. احتفظ بالمرجع أدناه.</span><span class="en">The sales team will contact you within one working day. Keep the reference below.</span></p>
+        <div id="reg-summary" style="margin-top:12px"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand__mark">MADAR</span><span class="brand__ar">مدار</span><span class="brand__dot"></span></a>
+        <p class="small" style="margin-top:14px;max-width:34ch"><span class="ar">مطوّر سكني في الرياض. نخطط ونبني مجتمعات مسوّرة صغيرة، بمواد محلية وحدائق حقيقية.</span><span class="en">A residential developer in Riyadh. We plan and build small gated communities with local materials and real gardens.</span></p>
+      </div>
+      <div>
+        <div class="foot-h"><span class="ar">الموقع</span><span class="en">Explore</span></div>
+        <ul class="foot-list">
+          <li><a href="community.html"><span class="ar">الحي والمخطط</span><span class="en">The community</span></a></li>
+          <li><a href="residences.html"><span class="ar">الوحدات</span><span class="en">Residences</span></a></li>
+          <li><a href="amenities.html"><span class="ar">المرافق</span><span class="en">Amenities</span></a></li>
+          <li><a href="location.html"><span class="ar">الموقع</span><span class="en">Location</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="foot-h"><span class="ar">البيع</span><span class="en">Sales</span></div>
+        <ul class="foot-list">
+          <li><a href="payment-plans.html"><span class="ar">خطط الدفع</span><span class="en">Payment plans</span></a></li>
+          <li><a href="register.html"><span class="ar">سجّل اهتمامك</span><span class="en">Register interest</span></a></li>
+          <li><a href="journal.html"><span class="ar">المجلة</span><span class="en">Journal</span></a></li>
+          <li><a href="contact.html"><span class="ar">تواصل</span><span class="en">Contact</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="foot-h"><span class="ar">مركز البيع</span><span class="en">Sales centre</span></div>
+        <p class="small" style="margin:0 0 8px"><span class="ar">مركز البيع، طريق أنس بن مالك، حي النرجس، الرياض 13327</span><span class="en">Sales centre, Anas Bin Malik Road, Al Narjis, Riyadh 13327</span></p>
+        <p class="small mono" style="margin:0 0 4px" dir="ltr">+966 11 488 3020</p>
+        <p class="small" style="margin:0"><a href="mailto:sales@madar.sa">sales@madar.sa</a></p>
+        <p class="small" style="margin:6px 0 0"><span class="ar">الأحد – الخميس 9ص – 6م · السبت 10ص – 4م</span><span class="en">Sun–Thu 9am–6pm · Sat 10am–4pm</span></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 <span class="ar">مدار للتطوير العقاري</span><span class="en">MADAR Real Estate Development</span></span>
+      <span><span class="ar">الأسعار والمواصفات توضيحية وقابلة للتغيير. هذا موقع تجريبي لأغراض العرض.</span><span class="en">Prices and specifications are indicative and subject to change. This is a demonstration site.</span></span>
+    </div>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
