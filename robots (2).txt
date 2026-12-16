@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://amirstudio7.github.io/madar/sitemap.xml
